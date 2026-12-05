@@ -1,0 +1,51 @@
+Bảy mươi phần trăm. Đó là tỷ lệ lỗ hổng bảo mật mà Microsoft thống kê được, và chúng đều đến từ cùng một loại lỗi: lỗi quản lý bộ nhớ.
+Để giải quyết vấn đề này, các ông lớn công nghệ đang cùng đặt cược vào một ngôn ngữ lập trình. Tên nó là Rust.
+Hôm nay, chúng ta sẽ tìm hiểu Rust có gì đặc biệt, và vì sao Google, Microsoft, Amazon, hay cả nhân Linux, đều đang chuyển dần sang nó.
+
+Trước hết, hãy nói về vấn đề.
+Phần lớn phần mềm nền tảng của thế giới, từ hệ điều hành, trình duyệt đến máy chủ, được viết bằng C và C++.
+Hai ngôn ngữ này rất nhanh, nhưng giao toàn quyền quản lý bộ nhớ cho lập trình viên.
+Chỉ cần quên giải phóng bộ nhớ, giải phóng hai lần, hay đọc vượt ra ngoài vùng nhớ, là tin tặc có thể lợi dụng.
+Theo Microsoft, khoảng 70% lỗ hổng bảo mật được công bố mỗi năm là lỗi an toàn bộ nhớ. Tỷ lệ này gần như không đổi suốt hơn mười năm.
+
+Rust ra đời để giải quyết đúng vấn đề đó.
+Ưu điểm thứ nhất: an toàn bộ nhớ ngay từ lúc biên dịch.
+Rust có cơ chế quyền sở hữu. Mỗi vùng nhớ chỉ có một chủ, và trình biên dịch kiểm tra mọi lần mượn dữ liệu.
+Đoạn mã nào có nguy cơ lỗi bộ nhớ sẽ bị từ chối ngay, trước khi kịp chạy.
+
+Ưu điểm thứ hai: nhanh ngang C và C++.
+Rust không dùng bộ thu gom rác, nên không có những khoảng dừng bất chợt.
+Bạn có sự an toàn của ngôn ngữ hiện đại, mà vẫn giữ được tốc độ của ngôn ngữ hệ thống.
+
+Ưu điểm thứ ba: lập trình đa luồng an toàn hơn.
+Lỗi tranh chấp dữ liệu, vốn rất khó tìm, bị chặn ngay khi biên dịch.
+
+Ưu điểm thứ tư: bộ công cụ hiện đại.
+Rust đi kèm Cargo, giúp quản lý thư viện, biên dịch và kiểm thử chỉ bằng vài câu lệnh.
+Có lẽ vì vậy, trong khảo sát Stack Overflow năm 2025, 72% người từng dùng Rust muốn tiếp tục dùng nó, cao nhất trong các ngôn ngữ.
+
+Vậy các công ty lớn đang làm gì với Rust?
+Google là ví dụ rõ nhất. Mã mới của Android được ưu tiên viết bằng Rust.
+Tháng 11 năm 2025, Google công bố: lần đầu tiên, lỗi an toàn bộ nhớ chiếm dưới 20% tổng số lỗ hổng của Android.
+Theo Google, mật độ lỗ hổng bộ nhớ trong mã Rust thấp hơn khoảng một nghìn lần so với C và C++.
+Không chỉ an toàn hơn, mã Rust còn tốn ít hơn khoảng 25% thời gian duyệt, và với các thay đổi lớn, ít bị rút lại hơn khoảng bốn lần.
+
+Microsoft cũng vào cuộc.
+Rust đã có mặt trong nhân Windows 11 và nhiều thành phần của nền tảng đám mây Azure.
+Từ năm 2022, Giám đốc công nghệ của Azure đã kêu gọi ngừng khởi động dự án mới bằng C và C++.
+
+Amazon dùng Rust để viết Firecracker, công nghệ máy ảo siêu nhẹ chạy bên dưới các dịch vụ đám mây của họ.
+Cloudflare thay máy chủ trung gian cũ bằng một hệ thống mới viết bằng Rust. Hệ thống này dùng ít hơn khoảng 70% CPU và 67% bộ nhớ.
+
+Ngay cả nhân Linux, nền móng của hàng tỷ thiết bị, cũng đã thay đổi.
+Tháng 12 năm 2025, các nhà phát triển nhân Linux thống nhất: Rust không còn là thử nghiệm, mà là một phần chính thức của nhân.
+
+Áp lực còn đến từ chính phủ.
+Các cơ quan an ninh mạng Mỹ khuyến nghị nhà sản xuất phần mềm công bố lộ trình chuyển sang ngôn ngữ an toàn bộ nhớ, trước ngày 1 tháng 1 năm 2026.
+
+Tuy vậy, Rust không phải phép màu.
+Ngôn ngữ này khá khó học, và trình biên dịch nổi tiếng là khó tính.
+Hàng tỷ dòng C và C++ cũng không thể viết lại trong một sớm một chiều.
+Vì thế, xu hướng chung là: viết mã mới bằng Rust, và thay dần những phần nhạy cảm nhất.
+
+Nhanh như C, an toàn như ngôn ngữ hiện đại. Đó là lý do Rust đang dần trở thành nền móng mới của phần mềm thế giới.

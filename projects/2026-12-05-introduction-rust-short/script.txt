@@ -1,0 +1,26 @@
+Bảy mươi phần trăm. Đó là tỷ lệ lỗ hổng bảo mật mà Microsoft thống kê được, và chúng đều đến từ cùng một loại lỗi: lỗi quản lý bộ nhớ.
+Để giải quyết vấn đề này, các ông lớn công nghệ đang cùng đặt cược vào một ngôn ngữ lập trình. Tên nó là Rust.
+
+Phần lớn phần mềm nền tảng của thế giới được viết bằng C và C++.
+Hai ngôn ngữ này rất nhanh, nhưng giao toàn quyền quản lý bộ nhớ cho lập trình viên.
+Chỉ cần quên giải phóng bộ nhớ, giải phóng hai lần, hay đọc vượt ra ngoài vùng nhớ, là tin tặc có thể lợi dụng.
+
+Rust giải quyết đúng vấn đề đó, với bốn ưu điểm.
+Một: an toàn bộ nhớ. Trình biên dịch kiểm tra mọi lần dùng bộ nhớ, và đoạn mã nguy hiểm bị từ chối trước khi kịp chạy.
+Hai: nhanh ngang C và C++, mà không cần bộ thu gom rác.
+Ba: lập trình đa luồng an toàn, lỗi tranh chấp dữ liệu bị chặn ngay khi biên dịch.
+Bốn: bộ công cụ Cargo hiện đại, quản lý thư viện, biên dịch và kiểm thử chỉ bằng vài câu lệnh.
+Có lẽ vì vậy, trong khảo sát Stack Overflow năm 2025, 72% người từng dùng Rust muốn tiếp tục dùng nó, cao nhất trong các ngôn ngữ.
+
+Vậy các ông lớn đang làm gì?
+Google ưu tiên viết mã mới của Android bằng Rust. Năm 2025, lần đầu tiên, lỗi an toàn bộ nhớ chiếm dưới 20% tổng số lỗ hổng của Android.
+Theo Google, mật độ lỗ hổng bộ nhớ trong mã Rust thấp hơn khoảng một nghìn lần so với C và C++. Mã Rust còn tốn ít hơn khoảng 25% thời gian duyệt.
+Microsoft đưa Rust vào nhân Windows 11 và nền tảng đám mây Azure.
+Amazon dùng Rust cho công nghệ máy ảo Firecracker. Cloudflare có hệ thống mới viết bằng Rust, dùng ít hơn khoảng 70% CPU và 67% bộ nhớ.
+Còn tháng 12 năm 2025, các nhà phát triển nhân Linux thống nhất: Rust không còn là thử nghiệm.
+Ngay cả chính phủ Mỹ cũng khuyến nghị nhà sản xuất phần mềm công bố lộ trình chuyển sang ngôn ngữ an toàn bộ nhớ, trước ngày 1 tháng 1 năm 2026.
+
+Tuy vậy, Rust khá khó học, và hàng tỷ dòng C và C++ không thể viết lại trong một sớm một chiều.
+Vì thế, xu hướng chung là: viết mã mới bằng Rust, và thay dần những phần nhạy cảm nhất.
+
+Nhanh như C, an toàn như ngôn ngữ hiện đại. Đó là lý do Rust đang dần trở thành nền móng mới của phần mềm thế giới.
