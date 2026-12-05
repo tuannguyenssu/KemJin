@@ -1,0 +1,148 @@
+{
+  "title": "Ponytail: để AI viết ít mã hơn",
+  "thumbnail": { "title": "Ponytail: Từ 335 dòng còn *10 dòng*", "icon": "sofa", "tag": "Thư Viện AI" },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Bạn nhờ AI làm một ô chọn ngày cho trang web. Nó có thể viết cho bạn 335 dòng mã. Cùng yêu cầu đó, khi được cài Ponytail, AI chỉ viết đúng 10 dòng.",
+      "visual": {
+        "type": "compare",
+        "heading": "Làm một *ô chọn ngày*",
+        "left": { "title": "AI thông thường", "icon": "file-code", "items": ["*335* dòng mã"] },
+        "right": { "title": "AI + Ponytail", "icon": "sofa", "items": ["*10* dòng mã"] }
+      }
+    },
+    {
+      "id": "s02",
+      "narration": "Ponytail là dự án mã nguồn mở đang có hơn 200 nghìn sao trên GitHub. Vậy nó là gì, và có nên dùng không?",
+      "visual": { "type": "title", "title": "*Ponytail*: AI lười mà giỏi?", "subtitle": "Hơn 200 nghìn sao trên GitHub", "icon": "star" }
+    },
+    {
+      "id": "s03",
+      "narration": "Ponytail là một bộ chỉ dẫn, gắn vào các trợ lý lập trình AI như Claude Code, Codex hay Cursor. Nó biến AI thành một lập trình viên lão làng, lười nhất phòng.",
+      "visual": { "type": "icon", "icon": "bot", "title": "Lập trình viên *lão làng*, lười nhất phòng", "caption": "Claude Code · Codex · Cursor" }
+    },
+    {
+      "id": "s04",
+      "narration": "Triết lý rất đơn giản: đoạn mã tốt nhất là đoạn mã không bao giờ phải viết.",
+      "visual": { "type": "quote", "text": "Đoạn mã tốt nhất là đoạn mã *không bao giờ phải viết*." }
+    },
+    {
+      "id": "s05",
+      "narration": "Vì sao lại cần lười? Vì trợ lý AI thường viết thừa. Được nhờ làm ô chọn ngày, nó cài thêm thư viện, hoặc tự dựng cả một cuốn lịch từ đầu.",
+      "visual": { "type": "icon", "icon": "package-plus", "title": "AI hay *viết thừa*", "caption": "Cài thêm thư viện, tự dựng cả cuốn lịch" }
+    },
+    {
+      "id": "s06",
+      "narration": "Mã càng nhiều thì càng tốn công đọc, càng tốn tiền chạy AI, và càng nhiều lỗi tiềm ẩn.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Mã càng nhiều…",
+        "items": [
+          { "icon": "eye", "text": "Càng tốn *công đọc*" },
+          { "icon": "wallet", "text": "Càng tốn *tiền* chạy AI" },
+          { "icon": "bug", "text": "Càng nhiều *lỗi tiềm ẩn*" }
+        ],
+        "revealAt": [0, 0, 0]
+      }
+    },
+    {
+      "id": "s07",
+      "narration": "Ponytail xử lý việc này bằng một chiếc thang. Trước tiên, AI phải đọc hiểu vấn đề và phần mã liên quan.",
+      "visual": { "type": "icon", "icon": "book-open", "title": "Trước tiên: *đọc hiểu*", "caption": "Vấn đề và phần mã liên quan" }
+    },
+    {
+      "id": "s08",
+      "narration": "Sau đó tự hỏi: tính năng này có thật sự cần không? Dự án đã có sẵn chưa? Thư viện chuẩn hay trình duyệt có làm được không? Viết một dòng có được không?",
+      "visual": {
+        "type": "steps",
+        "heading": "Chiếc thang *Ponytail*",
+        "steps": ["Có *thật sự cần*?", "Dự án *có sẵn* chưa?", "Thư viện chuẩn, *trình duyệt*?", "Viết *một dòng* được không?"]
+      }
+    },
+    {
+      "id": "s09",
+      "narration": "Chỉ khi tất cả đều không, AI mới viết phần tối thiểu. Nếu có logic, nó để lại một bài kiểm thử nhỏ.",
+      "visual": { "type": "icon", "icon": "flask-conical", "title": "Viết *tối thiểu*", "caption": "Có logic thì kèm một bài kiểm thử nhỏ" }
+    },
+    {
+      "id": "s10",
+      "narration": "Với ô chọn ngày, dự án đã có sẵn ô nhập liệu, trình duyệt đã có sẵn lịch. Ghép lại, chỉ còn 10 dòng.",
+      "visual": { "type": "stat", "value": 10, "suffix": " dòng", "label": "Ô nhập liệu có sẵn + *lịch của trình duyệt*", "icon": "calendar-days" }
+    },
+    {
+      "id": "s11",
+      "narration": "Kết quả ra sao? Theo đo đạc của chính tác giả trên 39 bài toán, phiên bản 5 giúp AI viết ít hơn 53% mã, tốn ít hơn 41% thời gian, rẻ hơn 26%, và ít hơn 45% token đầu ra.",
+      "visual": {
+        "type": "chart",
+        "heading": "Giảm so với *không dùng*",
+        "unit": "%",
+        "bars": [
+          { "label": "Lượng mã", "value": 53 },
+          { "label": "Thời gian", "value": 41 },
+          { "label": "Chi phí", "value": 26 },
+          { "label": "Token đầu ra", "value": 45 }
+        ],
+        "revealAt": [1, 1, 1, 1]
+      }
+    },
+    {
+      "id": "s12",
+      "narration": "Điều quan trọng là ít mã nhưng không ẩu. 98% đoạn logic rủi ro có kèm bài kiểm thử, so với 68% khi không dùng.",
+      "visual": { "type": "stat", "value": 98, "suffix": "%", "label": "logic rủi ro *có kiểm thử*", "icon": "shield-check", "items": ["Không dùng: 68%"] }
+    },
+    {
+      "id": "s13",
+      "narration": "Kiểm tra dữ liệu đầu vào, xử lý lỗi, bảo mật và khả năng tiếp cận không bao giờ bị cắt bỏ.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Không bao giờ *cắt bỏ*",
+        "items": [
+          { "icon": "list-checks", "text": "Kiểm tra *đầu vào*" },
+          { "icon": "bug-off", "text": "Xử lý *lỗi*" },
+          { "icon": "shield-lock", "text": "*Bảo mật*" },
+          { "icon": "hand-helping", "text": "Khả năng *tiếp cận*" }
+        ],
+        "revealAt": [0, 0, 0, 0]
+      }
+    },
+    {
+      "id": "s14",
+      "narration": "Ponytail còn có lệnh duyệt mã, và lệnh rà soát cả dự án để chỉ ra việc cần sửa trước.",
+      "visual": { "type": "icon", "icon": "search-code", "title": "Lệnh *duyệt mã* và *rà soát*", "caption": "Chỉ ra việc cần sửa trước" }
+    },
+    {
+      "id": "s15",
+      "narration": "Vậy khi nào nên dùng Ponytail? Khi trợ lý AI hay làm phức tạp vấn đề, thêm thư viện, thêm lớp trừu tượng không ai yêu cầu. Khi bạn làm trên một dự án có sẵn, và muốn AI tận dụng những gì đã có. Khi bạn muốn tiết kiệm chi phí và thời gian chạy AI. Và khi bạn cần một người duyệt mã khó tính trước khi đưa sản phẩm lên.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi nào *nên dùng*?",
+        "items": [
+          { "icon": "layers", "text": "AI hay *làm phức tạp*" },
+          { "icon": "folder-code", "text": "Dự án *có sẵn*" },
+          { "icon": "piggy-bank", "text": "Tiết kiệm *chi phí, thời gian*" },
+          { "icon": "user-check", "text": "Cần *duyệt mã* khó tính" }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "narration": "Ponytail có ba mức. Mức nhẹ vẫn làm đúng yêu cầu, chỉ gợi ý cách gọn hơn. Mức mặc định áp dụng đủ các quy tắc trên. Mức cao nhất còn phản biện cả yêu cầu của bạn.",
+      "visual": {
+        "type": "steps",
+        "heading": "*Ba mức* độ",
+        "steps": ["*Nhẹ*: gợi ý cách gọn hơn", "*Mặc định*: đủ quy tắc", "*Cao nhất*: phản biện yêu cầu"]
+      }
+    },
+    {
+      "id": "s17",
+      "narration": "Lưu ý: chỉ nên cài Ponytail từ kho chính thức trên GitHub, để tránh bản giả mạo.",
+      "visual": { "type": "icon", "icon": "shield-exclamation-point", "title": "Chỉ cài từ *kho chính thức*", "caption": "DietrichGebert/ponytail" }
+    },
+    {
+      "id": "s18",
+      "narration": "Viết ít hơn, nhưng không cẩu thả. Đó là cách lập trình viên lão làng làm việc, và giờ AI cũng có thể làm như vậy.",
+      "visual": { "type": "quote", "text": "Viết ít hơn, nhưng *không cẩu thả*." }
+    }
+  ]
+}

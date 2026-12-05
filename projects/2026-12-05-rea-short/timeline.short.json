@@ -1,0 +1,878 @@
+{
+  "title": "REA: Cho AI dịch ngược mọi phần mềm",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "theme": {
+    "background": [
+      "#FAF9F5",
+      "#F3EEE6"
+    ],
+    "accent": "#D97757",
+    "secondary": "#141413",
+    "text": "#141413",
+    "muted": "#5E5D59",
+    "card": "#FFFFFF",
+    "border": "#E8E6DC",
+    "track": "#E8E6DC",
+    "subtitleBg": "rgba(20,20,19,0.88)",
+    "subtitleText": "#FAF9F5",
+    "onAccent": "#FFFFFF",
+    "good": "#D97757",
+    "bad": "#87867F"
+  },
+  "subtitles": true,
+  "totalFrames": 3627,
+  "scenes": [
+    {
+      "id": "s01",
+      "visual": {
+        "type": "icon",
+        "icon": "scan-search",
+        "title": "Tính năng hay, *không có mã nguồn*?",
+        "caption": "Làm sao biết nó hoạt động thế nào?"
+      },
+      "from": 0,
+      "durationInFrames": 181,
+      "sentences": [
+        {
+          "text": "Bạn thấy một tính năng hay trong ứng dụng của người khác, nhưng không có mã nguồn để xem nó được làm thế nào.",
+          "audio": "audio/850aa7704da4.wav",
+          "from": 9,
+          "durationInFrames": 154,
+          "subs": [
+            {
+              "text": "Bạn thấy một tính năng hay",
+              "from": 9,
+              "to": 47
+            },
+            {
+              "text": "trong ứng dụng của người khác,",
+              "from": 47,
+              "to": 90
+            },
+            {
+              "text": "nhưng không có mã nguồn để",
+              "from": 90,
+              "to": 128
+            },
+            {
+              "text": "xem nó được làm thế nào.",
+              "from": 128,
+              "to": 163
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "visual": {
+        "type": "title",
+        "title": "REA: *Dịch ngược* mọi thứ",
+        "subtitle": "Reverse Engineer Anything",
+        "icon": "search-code"
+      },
+      "from": 181,
+      "durationInFrames": 171,
+      "sentences": [
+        {
+          "text": "Đó là lúc cần đến REA, viết tắt của Reverse Engineer Anything, nghĩa là dịch ngược mọi thứ.",
+          "audio": "audio/fe79f64f3caf.wav",
+          "from": 9,
+          "durationInFrames": 144,
+          "subs": [
+            {
+              "text": "Đó là lúc cần đến REA,",
+              "from": 9,
+              "to": 45
+            },
+            {
+              "text": "viết tắt của Reverse Engineer Anything,",
+              "from": 45,
+              "to": 108
+            },
+            {
+              "text": "nghĩa là dịch ngược mọi thứ.",
+              "from": 108,
+              "to": 153
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "visual": {
+        "type": "icon",
+        "icon": "code-xml",
+        "title": "*Mã nguồn mở*, miễn phí",
+        "caption": "Giấy phép MIT"
+      },
+      "from": 352,
+      "durationInFrames": 133,
+      "sentences": [
+        {
+          "text": "REA là dự án mã nguồn mở, miễn phí, theo giấy phép MIT.",
+          "audio": "audio/f143dbfdfe72.wav",
+          "from": 9,
+          "durationInFrames": 106,
+          "subs": [
+            {
+              "text": "REA là dự án mã nguồn mở, miễn phí,",
+              "from": 9,
+              "to": 78
+            },
+            {
+              "text": "theo giấy phép MIT.",
+              "from": 78,
+              "to": 115
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "visual": {
+        "type": "logos",
+        "heading": "Nối *trợ lý AI* với công cụ dịch ngược",
+        "items": [
+          {
+            "icon": "brand:claudecode"
+          },
+          {
+            "icon": "brand:codex"
+          },
+          {
+            "icon": "brand:cursor"
+          }
+        ]
+      },
+      "from": 485,
+      "durationInFrames": 188,
+      "sentences": [
+        {
+          "text": "Nó kết nối trợ lý lập trình AI như Claude Code, Codex hay Cursor với các công cụ dịch ngược chuyên nghiệp.",
+          "audio": "audio/7d36045b0706.wav",
+          "from": 9,
+          "durationInFrames": 161,
+          "subs": [
+            {
+              "text": "Nó kết nối trợ lý lập",
+              "from": 9,
+              "to": 42
+            },
+            {
+              "text": "trình AI như Claude Code,",
+              "from": 42,
+              "to": 81
+            },
+            {
+              "text": "Codex hay Cursor với các công",
+              "from": 81,
+              "to": 126
+            },
+            {
+              "text": "cụ dịch ngược chuyên nghiệp.",
+              "from": 126,
+              "to": 170
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "visual": {
+        "type": "steps",
+        "heading": "REA *hoạt động* thế nào?",
+        "steps": [
+          "Bạn *đặt câu hỏi*",
+          "REA *mở ứng dụng*",
+          "Tìm *đoạn mã* phía sau",
+          "AI đọc *bằng chứng*"
+        ],
+        "revealAt": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "from": 673,
+      "durationInFrames": 205,
+      "sentences": [
+        {
+          "text": "Bạn chỉ cần đặt câu hỏi.",
+          "audio": "audio/05026d28cbc0.wav",
+          "from": 9,
+          "durationInFrames": 41,
+          "subs": [
+            {
+              "text": "Bạn chỉ cần đặt câu hỏi.",
+              "from": 9,
+              "to": 50
+            }
+          ]
+        },
+        {
+          "text": "REA mở ứng dụng ra, tìm đoạn mã đứng sau tính năng, rồi đưa bằng chứng cho AI đọc.",
+          "audio": "audio/d70b72ff0e72.wav",
+          "from": 57,
+          "durationInFrames": 130,
+          "subs": [
+            {
+              "text": "REA mở ứng dụng ra,",
+              "from": 57,
+              "to": 88
+            },
+            {
+              "text": "tìm đoạn mã đứng sau tính năng,",
+              "from": 88,
+              "to": 138
+            },
+            {
+              "text": "rồi đưa bằng chứng cho AI đọc.",
+              "from": 138,
+              "to": 187
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "visual": {
+        "type": "icon",
+        "icon": "layers",
+        "title": "#1 *Một bộ công cụ*, nhiều loại phần mềm",
+        "caption": "Máy tính · Web · Android · Firmware"
+      },
+      "from": 878,
+      "durationInFrames": 270,
+      "sentences": [
+        {
+          "text": "REA có bốn ưu điểm chính.",
+          "audio": "audio/76d6ecdd1dcf.wav",
+          "from": 9,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "REA có bốn ưu điểm chính.",
+              "from": 9,
+              "to": 62
+            }
+          ]
+        },
+        {
+          "text": "Một: một bộ công cụ cho rất nhiều loại phần mềm, từ ứng dụng máy tính, ứng dụng web, đến ứng dụng Android và firmware.",
+          "audio": "audio/ff538881efce.wav",
+          "from": 69,
+          "durationInFrames": 183,
+          "subs": [
+            {
+              "text": "Một:",
+              "from": 69,
+              "to": 75
+            },
+            {
+              "text": "một bộ công cụ cho rất nhiều loại phần mềm,",
+              "from": 75,
+              "to": 144
+            },
+            {
+              "text": "từ ứng dụng máy tính, ứng dụng web,",
+              "from": 144,
+              "to": 199
+            },
+            {
+              "text": "đến ứng dụng Android và firmware.",
+              "from": 199,
+              "to": 252
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "visual": {
+        "type": "bullets",
+        "heading": "Thêm *3 ưu điểm*",
+        "items": [
+          {
+            "icon": "file-check",
+            "text": "#2 Kết luận *kèm bằng chứng*"
+          },
+          {
+            "icon": "laptop",
+            "text": "#3 Chạy *trên máy bạn*"
+          },
+          {
+            "icon": "terminal",
+            "text": "#4 *Một lệnh* cài, hơn chục trợ lý AI"
+          }
+        ]
+      },
+      "from": 1148,
+      "durationInFrames": 362,
+      "sentences": [
+        {
+          "text": "Hai: mỗi kết luận đều kèm bằng chứng, ghi rõ phát hiện đến từ đâu và điều gì chưa kiểm chứng được.",
+          "audio": "audio/cdef22da3901.wav",
+          "from": 9,
+          "durationInFrames": 137,
+          "subs": [
+            {
+              "text": "Hai: mỗi kết luận đều kèm bằng chứng,",
+              "from": 9,
+              "to": 62
+            },
+            {
+              "text": "ghi rõ phát hiện đến từ đâu và",
+              "from": 62,
+              "to": 105
+            },
+            {
+              "text": "điều gì chưa kiểm chứng được.",
+              "from": 105,
+              "to": 146
+            }
+          ]
+        },
+        {
+          "text": "Ba: việc phân tích chạy ngay trên máy của bạn.",
+          "audio": "audio/c1249d35b858.wav",
+          "from": 153,
+          "durationInFrames": 70,
+          "subs": [
+            {
+              "text": "Ba:",
+              "from": 153,
+              "to": 158
+            },
+            {
+              "text": "việc phân tích chạy ngay trên máy của bạn.",
+              "from": 158,
+              "to": 223
+            }
+          ]
+        },
+        {
+          "text": "Bốn: cài đặt bằng một câu lệnh, và hỗ trợ hơn chục trợ lý AI khác nhau.",
+          "audio": "audio/927ab35ce36d.wav",
+          "from": 230,
+          "durationInFrames": 113,
+          "subs": [
+            {
+              "text": "Bốn: cài đặt bằng một câu lệnh,",
+              "from": 230,
+              "to": 280
+            },
+            {
+              "text": "và hỗ trợ hơn chục trợ lý AI khác nhau.",
+              "from": 280,
+              "to": 343
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "visual": {
+        "type": "icon",
+        "icon": "hourglass",
+        "title": "Trước đây: *hàng giờ* đọc mã máy",
+        "caption": "Chuyên gia ngồi với Ghidra hay IDA"
+      },
+      "from": 1510,
+      "durationInFrames": 222,
+      "sentences": [
+        {
+          "text": "Vậy tại sao nên dùng REA?",
+          "audio": "audio/5c4f7b6be6c1.wav",
+          "from": 9,
+          "durationInFrames": 46,
+          "subs": [
+            {
+              "text": "Vậy tại sao nên dùng REA?",
+              "from": 9,
+              "to": 55
+            }
+          ]
+        },
+        {
+          "text": "Trước đây, dịch ngược cần chuyên gia ngồi hàng giờ với Ghidra hay IDA, đọc từng dòng mã máy.",
+          "audio": "audio/4d7ada0815a3.wav",
+          "from": 62,
+          "durationInFrames": 142,
+          "subs": [
+            {
+              "text": "Trước đây,",
+              "from": 62,
+              "to": 78
+            },
+            {
+              "text": "dịch ngược cần chuyên gia ngồi",
+              "from": 78,
+              "to": 126
+            },
+            {
+              "text": "hàng giờ với Ghidra hay IDA,",
+              "from": 126,
+              "to": 170
+            },
+            {
+              "text": "đọc từng dòng mã máy.",
+              "from": 170,
+              "to": 204
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "visual": {
+        "type": "compare",
+        "heading": "Vì sao *chọn REA*?",
+        "left": {
+          "title": "Công cụ khác",
+          "icon": "unplug",
+          "items": [
+            "Chỉ nối *một phần mềm*"
+          ]
+        },
+        "right": {
+          "title": "REA",
+          "icon": "layers",
+          "items": [
+            "Gom *tất cả* về một mối"
+          ]
+        }
+      },
+      "from": 1732,
+      "durationInFrames": 181,
+      "sentences": [
+        {
+          "text": "Các công cụ kết nối AI khác thường chỉ nối với một phần mềm duy nhất.",
+          "audio": "audio/f25ca93a13cf.wav",
+          "from": 9,
+          "durationInFrames": 96,
+          "subs": [
+            {
+              "text": "Các công cụ kết nối AI khác thường",
+              "from": 9,
+              "to": 57
+            },
+            {
+              "text": "chỉ nối với một phần mềm duy nhất.",
+              "from": 57,
+              "to": 105
+            }
+          ]
+        },
+        {
+          "text": "REA gom tất cả về một mối.",
+          "audio": "audio/81f91cb24ef1.wav",
+          "from": 113,
+          "durationInFrames": 51,
+          "subs": [
+            {
+              "text": "REA gom tất cả về một mối.",
+              "from": 113,
+              "to": 164
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "visual": {
+        "type": "steps",
+        "heading": "AI *tự làm* từ đầu đến cuối",
+        "steps": [
+          "Tự *điều tra*",
+          "Tự *hỏi thêm*",
+          "*Viết lại* tính năng"
+        ]
+      },
+      "from": 1913,
+      "durationInFrames": 140,
+      "sentences": [
+        {
+          "text": "AI tự điều tra, tự hỏi thêm, rồi viết lại tính năng cho dự án của bạn.",
+          "audio": "audio/2e6bb9e51af4.wav",
+          "from": 9,
+          "durationInFrames": 113,
+          "subs": [
+            {
+              "text": "AI tự điều tra, tự hỏi thêm,",
+              "from": 9,
+              "to": 55
+            },
+            {
+              "text": "rồi viết lại tính năng cho dự án của bạn.",
+              "from": 55,
+              "to": 122
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "visual": {
+        "type": "chart",
+        "heading": "Game khủng long: *quy tắc tốc độ*",
+        "bars": [
+          {
+            "label": "Ban đầu",
+            "value": 6
+          },
+          {
+            "label": "Tối đa",
+            "value": 13
+          }
+        ]
+      },
+      "from": 2053,
+      "durationInFrames": 217,
+      "sentences": [
+        {
+          "text": "Ví dụ, nó tìm ra quy tắc tăng tốc của trò chơi khủng long trên trình duyệt: tốc độ bắt đầu từ 6 và tăng dần đến 13.",
+          "audio": "audio/a408781e2dd4.wav",
+          "from": 9,
+          "durationInFrames": 190,
+          "subs": [
+            {
+              "text": "Ví dụ,",
+              "from": 9,
+              "to": 19
+            },
+            {
+              "text": "nó tìm ra quy tắc tăng tốc của trò",
+              "from": 19,
+              "to": 77
+            },
+            {
+              "text": "chơi khủng long trên trình duyệt:",
+              "from": 77,
+              "to": 133
+            },
+            {
+              "text": "tốc độ bắt đầu từ 6 và tăng dần đến 13.",
+              "from": 133,
+              "to": 199
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "visual": {
+        "type": "stat",
+        "value": 1.4,
+        "decimals": 1,
+        "prefix": "> ",
+        "suffix": " triệu",
+        "label": "lượt tải npm *trong một tháng*",
+        "icon": "download"
+      },
+      "from": 2270,
+      "durationInFrames": 145,
+      "sentences": [
+        {
+          "text": "Chỉ trong một tháng, gói REA trên npm có hơn 1,4 triệu lượt tải.",
+          "audio": "audio/4c17c9bda5e4.wav",
+          "from": 9,
+          "durationInFrames": 118,
+          "subs": [
+            {
+              "text": "Chỉ trong một tháng,",
+              "from": 9,
+              "to": 46
+            },
+            {
+              "text": "gói REA trên npm có hơn 1,4 triệu lượt tải.",
+              "from": 46,
+              "to": 127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi nào *nên dùng*?",
+        "items": [
+          {
+            "icon": "puzzle",
+            "text": "Hiểu tính năng, *làm bản riêng*"
+          },
+          {
+            "icon": "bug",
+            "text": "Mã độc, lỗ hổng, *CTF*"
+          },
+          {
+            "icon": "archive",
+            "text": "Gỡ lỗi, *khôi phục* phần mềm cũ"
+          }
+        ]
+      },
+      "from": 2415,
+      "durationInFrames": 410,
+      "sentences": [
+        {
+          "text": "Vậy khi nào nên dùng REA?",
+          "audio": "audio/be1d4b3aa048.wav",
+          "from": 9,
+          "durationInFrames": 48,
+          "subs": [
+            {
+              "text": "Vậy khi nào nên dùng REA?",
+              "from": 9,
+              "to": 57
+            }
+          ]
+        },
+        {
+          "text": "Khi bạn muốn hiểu một tính năng, để làm phiên bản của riêng mình.",
+          "audio": "audio/9ef7a7f80508.wav",
+          "from": 65,
+          "durationInFrames": 84,
+          "subs": [
+            {
+              "text": "Khi bạn muốn hiểu một tính năng,",
+              "from": 65,
+              "to": 107
+            },
+            {
+              "text": "để làm phiên bản của riêng mình.",
+              "from": 107,
+              "to": 149
+            }
+          ]
+        },
+        {
+          "text": "Khi phân tích mã độc, nghiên cứu lỗ hổng, hoặc giải đề thi bảo mật CTF.",
+          "audio": "audio/655b7a073de3.wav",
+          "from": 156,
+          "durationInFrames": 108,
+          "subs": [
+            {
+              "text": "Khi phân tích mã độc, nghiên cứu lỗ hổng,",
+              "from": 156,
+              "to": 219
+            },
+            {
+              "text": "hoặc giải đề thi bảo mật CTF.",
+              "from": 219,
+              "to": 264
+            }
+          ]
+        },
+        {
+          "text": "Khi gỡ lỗi phần mềm do chính bạn sở hữu, hoặc khôi phục phần mềm cũ đã mất mã nguồn.",
+          "audio": "audio/ed01e7acdbab.wav",
+          "from": 271,
+          "durationInFrames": 120,
+          "subs": [
+            {
+              "text": "Khi gỡ lỗi phần mềm do chính bạn sở hữu,",
+              "from": 271,
+              "to": 329
+            },
+            {
+              "text": "hoặc khôi phục phần mềm cũ đã mất mã nguồn.",
+              "from": 329,
+              "to": 391
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "visual": {
+        "type": "compare",
+        "heading": "*Lưu ý* khi dùng",
+        "left": {
+          "title": "Giới hạn",
+          "icon": "triangle-exclamation-point",
+          "items": [
+            "Không ra *mã nguồn gốc*",
+            "AI *vẫn có thể sai*"
+          ]
+        },
+        "right": {
+          "title": "Dùng đúng",
+          "icon": "shield-check",
+          "items": [
+            "Có *quyền phân tích*",
+            "Không *bẻ khóa*, sao chép"
+          ]
+        }
+      },
+      "from": 2825,
+      "durationInFrames": 357,
+      "sentences": [
+        {
+          "text": "Nhưng hãy nhớ, REA không khôi phục được mã nguồn gốc, và kết quả của AI vẫn có thể sai.",
+          "audio": "audio/b0b8661babe8.wav",
+          "from": 9,
+          "durationInFrames": 144,
+          "subs": [
+            {
+              "text": "Nhưng hãy nhớ,",
+              "from": 9,
+              "to": 33
+            },
+            {
+              "text": "REA không khôi phục được mã nguồn gốc,",
+              "from": 33,
+              "to": 97
+            },
+            {
+              "text": "và kết quả của AI vẫn có thể sai.",
+              "from": 97,
+              "to": 153
+            }
+          ]
+        },
+        {
+          "text": "Và chỉ dùng REA với phần mềm bạn có quyền phân tích, không dùng để bẻ khóa bản quyền hay sao chép mã của người khác.",
+          "audio": "audio/71769a4b6893.wav",
+          "from": 161,
+          "durationInFrames": 178,
+          "subs": [
+            {
+              "text": "Và chỉ dùng REA với phần",
+              "from": 161,
+              "to": 199
+            },
+            {
+              "text": "mềm bạn có quyền phân tích,",
+              "from": 199,
+              "to": 241
+            },
+            {
+              "text": "không dùng để bẻ khóa bản quyền",
+              "from": 241,
+              "to": 290
+            },
+            {
+              "text": "hay sao chép mã của người khác.",
+              "from": 290,
+              "to": 339
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "visual": {
+        "type": "quote",
+        "text": "Thấy tính năng hay, *hiểu đến tận mã máy*.",
+        "author": "REA – Reverse Engineer Anything"
+      },
+      "from": 3182,
+      "durationInFrames": 181,
+      "sentences": [
+        {
+          "text": "Thấy một tính năng hay, hiểu nó đến tận mã máy.",
+          "audio": "audio/fa7b19fe590c.wav",
+          "from": 9,
+          "durationInFrames": 75,
+          "subs": [
+            {
+              "text": "Thấy một tính năng hay,",
+              "from": 9,
+              "to": 47
+            },
+            {
+              "text": "hiểu nó đến tận mã máy.",
+              "from": 47,
+              "to": 84
+            }
+          ]
+        },
+        {
+          "text": "Đó là điều REA mang lại cho lập trình viên.",
+          "audio": "audio/62e941fded3a.wav",
+          "from": 91,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Đó là điều REA mang lại cho lập trình viên.",
+              "from": 91,
+              "to": 163
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "KemJin News",
+    "tagline": "Tin tức ngắn gọn, dễ hiểu",
+    "outro": {
+      "from": 3363,
+      "durationInFrames": 264,
+      "title": "Cảm ơn bạn đã xem hết video!",
+      "subtitle": "Đăng ký để không bỏ lỡ các tin tức mới nhất",
+      "sentences": [
+        {
+          "text": "Cảm ơn bạn đã xem hết video.",
+          "audio": "audio/529dabe56e57.wav",
+          "from": 18,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "Cảm ơn bạn đã xem hết video.",
+              "from": 18,
+              "to": 71
+            }
+          ]
+        },
+        {
+          "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh để không bỏ lỡ những video hữu ích nhé!",
+          "audio": "audio/d78aa3b47b5c.wav",
+          "from": 78,
+          "durationInFrames": 149,
+          "subs": [
+            {
+              "text": "Đừng quên bấm thích, bình luận,",
+              "from": 78,
+              "to": 128
+            },
+            {
+              "text": "chia sẻ và đăng ký kênh để không",
+              "from": 128,
+              "to": 179
+            },
+            {
+              "text": "bỏ lỡ những video hữu ích nhé!",
+              "from": 179,
+              "to": 227
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "audio": {
+    "music": true,
+    "musicVolume": 0.1,
+    "musicDuck": 0.45,
+    "sfx": true,
+    "sfxVolume": 1
+  }
+}

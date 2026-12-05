@@ -1,0 +1,1104 @@
+{
+  "title": "Paperclip: quản lý cả đội nhân viên AI",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "theme": {
+    "background": [
+      "#FAF9F5",
+      "#F3EEE6"
+    ],
+    "accent": "#D97757",
+    "secondary": "#141413",
+    "text": "#141413",
+    "muted": "#5E5D59",
+    "card": "#FFFFFF",
+    "border": "#E8E6DC",
+    "track": "#E8E6DC",
+    "subtitleBg": "rgba(20,20,19,0.88)",
+    "subtitleText": "#FAF9F5",
+    "onAccent": "#FFFFFF",
+    "good": "#D97757",
+    "bad": "#87867F"
+  },
+  "subtitles": true,
+  "totalFrames": 4664,
+  "scenes": [
+    {
+      "id": "s01",
+      "visual": {
+        "type": "title",
+        "title": "Paperclip: *Công ty* của các AI",
+        "subtitle": "Mã nguồn mở · Quản lý đội agent AI",
+        "icon": "paperclip"
+      },
+      "from": 0,
+      "durationInFrames": 268,
+      "sentences": [
+        {
+          "text": "Bạn đang dùng nhiều trợ lý AI cùng lúc, và bắt đầu thấy rối?",
+          "audio": "audio/0f8bcd89b2fc.wav",
+          "from": 9,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Bạn đang dùng nhiều trợ lý AI cùng lúc,",
+              "from": 9,
+              "to": 74
+            },
+            {
+              "text": "và bắt đầu thấy rối?",
+              "from": 74,
+              "to": 108
+            }
+          ]
+        },
+        {
+          "text": "Một dự án mã nguồn mở muốn biến chúng thành cả một công ty.",
+          "audio": "audio/50ce24859a02.wav",
+          "from": 115,
+          "durationInFrames": 89,
+          "subs": [
+            {
+              "text": "Một dự án mã nguồn mở muốn",
+              "from": 115,
+              "to": 155
+            },
+            {
+              "text": "biến chúng thành cả một công ty.",
+              "from": 155,
+              "to": 204
+            }
+          ]
+        },
+        {
+          "text": "Tên nó là Paperclip.",
+          "audio": "audio/7dd03cf73631.wav",
+          "from": 211,
+          "durationInFrames": 39,
+          "subs": [
+            {
+              "text": "Tên nó là Paperclip.",
+              "from": 211,
+              "to": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "visual": {
+        "type": "icon",
+        "icon": "building",
+        "title": "Agent AI = *nhân viên*",
+        "caption": "Paperclip = cả công ty"
+      },
+      "from": 268,
+      "durationInFrames": 275,
+      "sentences": [
+        {
+          "text": "Paperclip là ứng dụng giúp bạn quản lý cả một đội nhân viên AI.",
+          "audio": "audio/92a4caac8e34.wav",
+          "from": 9,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Paperclip là ứng dụng giúp bạn",
+              "from": 9,
+              "to": 57
+            },
+            {
+              "text": "quản lý cả một đội nhân viên AI.",
+              "from": 57,
+              "to": 108
+            }
+          ]
+        },
+        {
+          "text": "Nhóm phát triển ví von: nếu mỗi agent AI là một nhân viên, thì Paperclip chính là công ty.",
+          "audio": "audio/edf8c9621ed5.wav",
+          "from": 115,
+          "durationInFrames": 142,
+          "subs": [
+            {
+              "text": "Nhóm phát triển ví von:",
+              "from": 115,
+              "to": 152
+            },
+            {
+              "text": "nếu mỗi agent AI là một nhân viên,",
+              "from": 152,
+              "to": 207
+            },
+            {
+              "text": "thì Paperclip chính là công ty.",
+              "from": 207,
+              "to": 257
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi dùng *nhiều AI*",
+        "items": [
+          {
+            "icon": "eye-off",
+            "text": "Mất dấu *việc đang làm*"
+          },
+          {
+            "icon": "trending-up",
+            "text": "Chi phí *tăng vọt*"
+          },
+          {
+            "icon": "repeat",
+            "text": "Việc định kỳ *nhắc tay*"
+          },
+          {
+            "icon": "layers",
+            "text": "Paperclip *gom về một chỗ*"
+          }
+        ],
+        "revealAt": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "from": 543,
+      "durationInFrames": 403,
+      "sentences": [
+        {
+          "text": "Vậy nó giải quyết vấn đề gì?",
+          "audio": "audio/5f149df8a232.wav",
+          "from": 9,
+          "durationInFrames": 46,
+          "subs": [
+            {
+              "text": "Vậy nó giải quyết vấn đề gì?",
+              "from": 9,
+              "to": 55
+            }
+          ]
+        },
+        {
+          "text": "Khi chạy nhiều agent AI, bạn dễ mất dấu việc nào đang làm, chi phí tăng vọt, và phải canh chừng từng agent.",
+          "audio": "audio/2b5f16cfb567.wav",
+          "from": 62,
+          "durationInFrames": 176,
+          "subs": [
+            {
+              "text": "Khi chạy nhiều agent AI,",
+              "from": 62,
+              "to": 103
+            },
+            {
+              "text": "bạn dễ mất dấu việc nào đang làm,",
+              "from": 103,
+              "to": 158
+            },
+            {
+              "text": "chi phí tăng vọt,",
+              "from": 158,
+              "to": 187
+            },
+            {
+              "text": "và phải canh chừng từng agent.",
+              "from": 187,
+              "to": 238
+            }
+          ]
+        },
+        {
+          "text": "Những việc định kỳ cũng phải tự tay nhắc lại mỗi lần.",
+          "audio": "audio/1d6ede7a4af8.wav",
+          "from": 245,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Những việc định kỳ cũng",
+              "from": 245,
+              "to": 277
+            },
+            {
+              "text": "phải tự tay nhắc lại mỗi lần.",
+              "from": 277,
+              "to": 317
+            }
+          ]
+        },
+        {
+          "text": "Paperclip gom tất cả về một chỗ.",
+          "audio": "audio/595b7c91b37a.wav",
+          "from": 324,
+          "durationInFrames": 60,
+          "subs": [
+            {
+              "text": "Paperclip gom tất cả về một chỗ.",
+              "from": 324,
+              "to": 384
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "visual": {
+        "type": "icon",
+        "icon": "network",
+        "title": "#1 *Sơ đồ tổ chức*",
+        "caption": "Claude Code · Codex · Cursor…"
+      },
+      "from": 946,
+      "durationInFrames": 290,
+      "sentences": [
+        {
+          "text": "Có bốn ý tưởng chính.",
+          "audio": "audio/d685b6879a04.wav",
+          "from": 9,
+          "durationInFrames": 36,
+          "subs": [
+            {
+              "text": "Có bốn ý tưởng chính.",
+              "from": 9,
+              "to": 45
+            }
+          ]
+        },
+        {
+          "text": "Một: sơ đồ tổ chức.",
+          "audio": "audio/f8bdf2f12a83.wav",
+          "from": 53,
+          "durationInFrames": 36,
+          "subs": [
+            {
+              "text": "Một: sơ đồ tổ chức.",
+              "from": 53,
+              "to": 89
+            }
+          ]
+        },
+        {
+          "text": "Bạn chọn agent mình thích, như Claude Code, Codex hay Cursor, rồi xếp chúng vào sơ đồ như một công ty thật.",
+          "audio": "audio/038ceea626ee.wav",
+          "from": 96,
+          "durationInFrames": 176,
+          "subs": [
+            {
+              "text": "Bạn chọn agent mình thích, như Claude Code,",
+              "from": 96,
+              "to": 169
+            },
+            {
+              "text": "Codex hay Cursor,",
+              "from": 169,
+              "to": 198
+            },
+            {
+              "text": "rồi xếp chúng vào sơ đồ",
+              "from": 198,
+              "to": 236
+            },
+            {
+              "text": "như một công ty thật.",
+              "from": 236,
+              "to": 272
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "visual": {
+        "type": "bullets",
+        "items": [
+          {
+            "icon": "target",
+            "text": "#2 *Mục tiêu* chung"
+          },
+          {
+            "icon": "heart-pulse",
+            "text": "#3 *Nhịp tim*: tự thức dậy"
+          }
+        ],
+        "revealAt": [
+          0,
+          2
+        ]
+      },
+      "from": 1236,
+      "durationInFrames": 292,
+      "sentences": [
+        {
+          "text": "Hai: mục tiêu.",
+          "audio": "audio/db93611b771b.wav",
+          "from": 9,
+          "durationInFrames": 29,
+          "subs": [
+            {
+              "text": "Hai: mục tiêu.",
+              "from": 9,
+              "to": 38
+            }
+          ]
+        },
+        {
+          "text": "Mỗi nhiệm vụ đều gắn với mục tiêu chung của tổ chức.",
+          "audio": "audio/d0719623acbb.wav",
+          "from": 45,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Mỗi nhiệm vụ đều gắn với",
+              "from": 45,
+              "to": 79
+            },
+            {
+              "text": "mục tiêu chung của tổ chức.",
+              "from": 79,
+              "to": 117
+            }
+          ]
+        },
+        {
+          "text": "Ba: nhịp tim.",
+          "audio": "audio/07738e10e7ee.wav",
+          "from": 125,
+          "durationInFrames": 29,
+          "subs": [
+            {
+              "text": "Ba: nhịp tim.",
+              "from": 125,
+              "to": 154
+            }
+          ]
+        },
+        {
+          "text": "Agent tự thức dậy khi được giao việc, có tin nhắn mới, hoặc đến giờ hẹn.",
+          "audio": "audio/b8486ef22c19.wav",
+          "from": 161,
+          "durationInFrames": 113,
+          "subs": [
+            {
+              "text": "Agent tự thức dậy khi được giao việc,",
+              "from": 161,
+              "to": 220
+            },
+            {
+              "text": "có tin nhắn mới, hoặc đến giờ hẹn.",
+              "from": 220,
+              "to": 274
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "visual": {
+        "type": "icon",
+        "icon": "wallet",
+        "title": "#4 *Ngân sách*",
+        "caption": "Chạm hạn mức là tự dừng · Có bước duyệt"
+      },
+      "from": 1528,
+      "durationInFrames": 290,
+      "sentences": [
+        {
+          "text": "Bốn: ngân sách.",
+          "audio": "audio/69b6bc0aa769.wav",
+          "from": 9,
+          "durationInFrames": 32,
+          "subs": [
+            {
+              "text": "Bốn: ngân sách.",
+              "from": 9,
+              "to": 41
+            }
+          ]
+        },
+        {
+          "text": "Bạn đặt hạn mức chi phí cho từng agent, chạm giới hạn là agent tự dừng.",
+          "audio": "audio/32d6d0039f90.wav",
+          "from": 48,
+          "durationInFrames": 106,
+          "subs": [
+            {
+              "text": "Bạn đặt hạn mức chi phí cho từng agent,",
+              "from": 48,
+              "to": 107
+            },
+            {
+              "text": "chạm giới hạn là agent tự dừng.",
+              "from": 107,
+              "to": 154
+            }
+          ]
+        },
+        {
+          "text": "Ngoài ra còn có các bước duyệt, để con người kiểm tra trước những việc quan trọng.",
+          "audio": "audio/9c0c7baf0648.wav",
+          "from": 161,
+          "durationInFrames": 111,
+          "subs": [
+            {
+              "text": "Ngoài ra còn có các bước duyệt,",
+              "from": 161,
+              "to": 204
+            },
+            {
+              "text": "để con người kiểm tra",
+              "from": 204,
+              "to": 233
+            },
+            {
+              "text": "trước những việc quan trọng.",
+              "from": 233,
+              "to": 272
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "visual": {
+        "type": "steps",
+        "heading": "Ví dụ: *ra mắt sản phẩm*",
+        "steps": [
+          "Đặt *mục tiêu*",
+          "Nghiên cứu · *Viết mã* · Nội dung"
+        ],
+        "revealAt": [
+          1,
+          2
+        ]
+      },
+      "from": 1818,
+      "durationInFrames": 275,
+      "sentences": [
+        {
+          "text": "Hãy hình dung một ví dụ.",
+          "audio": "audio/4ca6c89a863b.wav",
+          "from": 9,
+          "durationInFrames": 41,
+          "subs": [
+            {
+              "text": "Hãy hình dung một ví dụ.",
+              "from": 9,
+              "to": 50
+            }
+          ]
+        },
+        {
+          "text": "Bạn đặt mục tiêu: ra mắt một sản phẩm mới.",
+          "audio": "audio/61206b078946.wav",
+          "from": 57,
+          "durationInFrames": 65,
+          "subs": [
+            {
+              "text": "Bạn đặt mục tiêu: ra mắt một sản phẩm mới.",
+              "from": 57,
+              "to": 122
+            }
+          ]
+        },
+        {
+          "text": "Một agent nghiên cứu thị trường, một agent viết mã, một agent soạn nội dung quảng bá.",
+          "audio": "audio/39c676c75689.wav",
+          "from": 130,
+          "durationInFrames": 128,
+          "subs": [
+            {
+              "text": "Một agent nghiên cứu thị trường,",
+              "from": 130,
+              "to": 179
+            },
+            {
+              "text": "một agent viết mã,",
+              "from": 179,
+              "to": 207
+            },
+            {
+              "text": "một agent soạn nội dung quảng bá.",
+              "from": 207,
+              "to": 258
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "visual": {
+        "type": "bullets",
+        "heading": "Mỗi agent *tự vận hành*",
+        "items": [
+          {
+            "icon": "list-checks",
+            "text": "Tự *nhận việc*, báo cáo"
+          },
+          {
+            "icon": "list-clock",
+            "text": "Mọi hoạt động *được ghi lại*"
+          },
+          {
+            "icon": "shield-check",
+            "text": "Việc quan trọng *chờ duyệt*"
+          }
+        ]
+      },
+      "from": 2093,
+      "durationInFrames": 342,
+      "sentences": [
+        {
+          "text": "Mỗi agent tự nhận việc, làm việc, và báo cáo trong luồng nhiệm vụ của mình.",
+          "audio": "audio/b901634357c9.wav",
+          "from": 9,
+          "durationInFrames": 108,
+          "subs": [
+            {
+              "text": "Mỗi agent tự nhận việc, làm việc,",
+              "from": 9,
+              "to": 57
+            },
+            {
+              "text": "và báo cáo trong luồng nhiệm vụ của mình.",
+              "from": 57,
+              "to": 117
+            }
+          ]
+        },
+        {
+          "text": "Mọi hoạt động đều được ghi lại, nên bạn luôn biết ai đã làm gì.",
+          "audio": "audio/0b7a933dfffc.wav",
+          "from": 125,
+          "durationInFrames": 94,
+          "subs": [
+            {
+              "text": "Mọi hoạt động đều được ghi lại,",
+              "from": 125,
+              "to": 172
+            },
+            {
+              "text": "nên bạn luôn biết ai đã làm gì.",
+              "from": 172,
+              "to": 219
+            }
+          ]
+        },
+        {
+          "text": "Việc quan trọng sẽ chờ bạn duyệt, còn chi phí luôn nằm trong ngân sách.",
+          "audio": "audio/92f4e766071f.wav",
+          "from": 226,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Việc quan trọng sẽ chờ bạn duyệt,",
+              "from": 226,
+              "to": 273
+            },
+            {
+              "text": "còn chi phí luôn nằm trong ngân sách.",
+              "from": 273,
+              "to": 325
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "visual": {
+        "type": "icon",
+        "icon": "plug",
+        "title": "Kết nối *GitHub, Notion*…",
+        "caption": "Chạy agent tách biệt trên đám mây"
+      },
+      "from": 2435,
+      "durationInFrames": 270,
+      "sentences": [
+        {
+          "text": "Paperclip còn kết nối được với GitHub, Notion và nhiều công cụ khác.",
+          "audio": "audio/478c0a987a87.wav",
+          "from": 9,
+          "durationInFrames": 111,
+          "subs": [
+            {
+              "text": "Paperclip còn kết nối được với GitHub,",
+              "from": 9,
+              "to": 72
+            },
+            {
+              "text": "Notion và nhiều công cụ khác.",
+              "from": 72,
+              "to": 120
+            }
+          ]
+        },
+        {
+          "text": "Các agent cũng có thể chạy trong môi trường tách biệt trên đám mây, thay vì trên máy của bạn.",
+          "audio": "audio/c442b84107b3.wav",
+          "from": 127,
+          "durationInFrames": 125,
+          "subs": [
+            {
+              "text": "Các agent cũng có thể chạy trong",
+              "from": 127,
+              "to": 171
+            },
+            {
+              "text": "môi trường tách biệt trên đám mây,",
+              "from": 171,
+              "to": 218
+            },
+            {
+              "text": "thay vì trên máy của bạn.",
+              "from": 218,
+              "to": 252
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "visual": {
+        "type": "bullets",
+        "heading": "Còn *nhiều hơn*",
+        "items": [
+          {
+            "icon": "calendar-clock",
+            "text": "Lên lịch *việc lặp lại*"
+          },
+          {
+            "icon": "users",
+            "text": "Đội agent *dựng sẵn*"
+          },
+          {
+            "icon": "building",
+            "text": "Nhiều *tổ chức* cùng lúc"
+          },
+          {
+            "icon": "smartphone",
+            "text": "Dùng trên *điện thoại*"
+          }
+        ],
+        "revealAt": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "from": 2705,
+      "durationInFrames": 400,
+      "sentences": [
+        {
+          "text": "Bạn có thể lên lịch cho các công việc lặp lại, và dùng những đội agent dựng sẵn để bắt đầu nhanh hơn.",
+          "audio": "audio/f70ca3c1c55a.wav",
+          "from": 9,
+          "durationInFrames": 156,
+          "subs": [
+            {
+              "text": "Bạn có thể lên lịch cho",
+              "from": 9,
+              "to": 46
+            },
+            {
+              "text": "các công việc lặp lại,",
+              "from": 46,
+              "to": 81
+            },
+            {
+              "text": "và dùng những đội agent",
+              "from": 81,
+              "to": 117
+            },
+            {
+              "text": "dựng sẵn để bắt đầu nhanh hơn.",
+              "from": 117,
+              "to": 165
+            }
+          ]
+        },
+        {
+          "text": "Chỉ một lần cài đặt, bạn có thể chạy nhiều tổ chức cùng lúc.",
+          "audio": "audio/b4e5f0272dfb.wav",
+          "from": 173,
+          "durationInFrames": 84,
+          "subs": [
+            {
+              "text": "Chỉ một lần cài đặt,",
+              "from": 173,
+              "to": 201
+            },
+            {
+              "text": "bạn có thể chạy nhiều tổ chức cùng lúc.",
+              "from": 201,
+              "to": 257
+            }
+          ]
+        },
+        {
+          "text": "Ứng dụng còn dùng tốt trên điện thoại, để bạn theo dõi đội AI của mình mọi lúc.",
+          "audio": "audio/491501a69eb6.wav",
+          "from": 264,
+          "durationInFrames": 118,
+          "subs": [
+            {
+              "text": "Ứng dụng còn dùng tốt trên điện thoại,",
+              "from": 264,
+              "to": 321
+            },
+            {
+              "text": "để bạn theo dõi đội AI của mình mọi lúc.",
+              "from": 321,
+              "to": 382
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "visual": {
+        "type": "icon",
+        "icon": "briefcase",
+        "title": "Không chỉ *lập trình*",
+        "caption": "Nghiên cứu · Vận hành · Nội dung"
+      },
+      "from": 3105,
+      "durationInFrames": 198,
+      "sentences": [
+        {
+          "text": "Và Paperclip không chỉ dành cho lập trình.",
+          "audio": "audio/37bd1bdd1d9e.wav",
+          "from": 9,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Và Paperclip không chỉ dành cho lập trình.",
+              "from": 9,
+              "to": 81
+            }
+          ]
+        },
+        {
+          "text": "Nó còn dùng được cho nghiên cứu, vận hành hay sản xuất nội dung.",
+          "audio": "audio/d0f83a73d91c.wav",
+          "from": 88,
+          "durationInFrames": 92,
+          "subs": [
+            {
+              "text": "Nó còn dùng được cho nghiên cứu,",
+              "from": 88,
+              "to": 135
+            },
+            {
+              "text": "vận hành hay sản xuất nội dung.",
+              "from": 135,
+              "to": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "visual": {
+        "type": "icon",
+        "icon": "terminal",
+        "title": "Cài bằng *1 câu lệnh*",
+        "caption": "Chạy trên máy · Có sẵn cơ sở dữ liệu"
+      },
+      "from": 3303,
+      "durationInFrames": 181,
+      "sentences": [
+        {
+          "text": "Cài đặt chỉ cần một câu lệnh.",
+          "audio": "audio/1533f1a59cca.wav",
+          "from": 9,
+          "durationInFrames": 44,
+          "subs": [
+            {
+              "text": "Cài đặt chỉ cần một câu lệnh.",
+              "from": 9,
+              "to": 53
+            }
+          ]
+        },
+        {
+          "text": "Ứng dụng chạy ngay trên máy của bạn, với cơ sở dữ liệu đi kèm sẵn.",
+          "audio": "audio/4cb3d9919486.wav",
+          "from": 60,
+          "durationInFrames": 104,
+          "subs": [
+            {
+              "text": "Ứng dụng chạy ngay trên máy của bạn,",
+              "from": 60,
+              "to": 118
+            },
+            {
+              "text": "với cơ sở dữ liệu đi kèm sẵn.",
+              "from": 118,
+              "to": 164
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "visual": {
+        "type": "stat",
+        "value": 120,
+        "prefix": "~",
+        "suffix": "K",
+        "label": "sao *GitHub* · giấy phép MIT",
+        "icon": "star",
+        "items": [
+          "2.700+ lượt đóng góp mã"
+        ]
+      },
+      "from": 3484,
+      "durationInFrames": 357,
+      "sentences": [
+        {
+          "text": "Dự án dùng giấy phép MIT, và tính đến đầu tháng 12 năm 2026, đã có gần 120 nghìn sao trên GitHub.",
+          "audio": "audio/10cf17cdfb96.wav",
+          "from": 9,
+          "durationInFrames": 214,
+          "subs": [
+            {
+              "text": "Dự án dùng giấy phép MIT,",
+              "from": 9,
+              "to": 65
+            },
+            {
+              "text": "và tính đến đầu tháng 12 năm 2026,",
+              "from": 65,
+              "to": 142
+            },
+            {
+              "text": "đã có gần 120 nghìn sao trên GitHub.",
+              "from": 142,
+              "to": 223
+            }
+          ]
+        },
+        {
+          "text": "Nhóm phát triển cho biết đã hợp nhất hơn 2.700 lượt đóng góp mã.",
+          "audio": "audio/7cc1d5ad34f5.wav",
+          "from": 230,
+          "durationInFrames": 108,
+          "subs": [
+            {
+              "text": "Nhóm phát triển cho biết đã hợp",
+              "from": 230,
+              "to": 283
+            },
+            {
+              "text": "nhất hơn 2.700 lượt đóng góp mã.",
+              "from": 283,
+              "to": 338
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "visual": {
+        "type": "bullets",
+        "heading": "Cần *lưu ý*",
+        "items": [
+          {
+            "icon": "wrench",
+            "text": "Tự *chuẩn bị* agent"
+          },
+          {
+            "icon": "construction",
+            "text": "Chat, bộ nhớ *đang phát triển*"
+          },
+          {
+            "icon": "eye",
+            "text": "Dữ liệu sử dụng *bật sẵn*"
+          }
+        ]
+      },
+      "from": 3841,
+      "durationInFrames": 390,
+      "sentences": [
+        {
+          "text": "Tuy vậy, Paperclip không tự cài các agent AI, bạn vẫn phải tự chuẩn bị chúng.",
+          "audio": "audio/e6b0c7a98b6b.wav",
+          "from": 9,
+          "durationInFrames": 125,
+          "subs": [
+            {
+              "text": "Tuy vậy,",
+              "from": 9,
+              "to": 22
+            },
+            {
+              "text": "Paperclip không tự cài các agent AI,",
+              "from": 22,
+              "to": 82
+            },
+            {
+              "text": "bạn vẫn phải tự chuẩn bị chúng.",
+              "from": 82,
+              "to": 134
+            }
+          ]
+        },
+        {
+          "text": "Một số tính năng như trò chuyện với agent hay bộ nhớ vẫn đang được phát triển.",
+          "audio": "audio/18daf44d6d97.wav",
+          "from": 141,
+          "durationInFrames": 113,
+          "subs": [
+            {
+              "text": "Một số tính năng như trò chuyện với",
+              "from": 141,
+              "to": 192
+            },
+            {
+              "text": "agent hay bộ nhớ vẫn đang được phát triển.",
+              "from": 192,
+              "to": 254
+            }
+          ]
+        },
+        {
+          "text": "Và tính năng gửi dữ liệu sử dụng được bật sẵn, bạn nên tắt nếu cần riêng tư.",
+          "audio": "audio/bbc80c793b67.wav",
+          "from": 262,
+          "durationInFrames": 111,
+          "subs": [
+            {
+              "text": "Và tính năng gửi dữ",
+              "from": 262,
+              "to": 291
+            },
+            {
+              "text": "liệu sử dụng được bật sẵn,",
+              "from": 291,
+              "to": 330
+            },
+            {
+              "text": "bạn nên tắt nếu cần riêng tư.",
+              "from": 330,
+              "to": 373
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "visual": {
+        "type": "quote",
+        "text": "Không làm thay bạn, mà giúp bạn *quản lý AI*."
+      },
+      "from": 4231,
+      "durationInFrames": 169,
+      "sentences": [
+        {
+          "text": "Paperclip không làm việc thay bạn.",
+          "audio": "audio/637c9e04ad37.wav",
+          "from": 9,
+          "durationInFrames": 51,
+          "subs": [
+            {
+              "text": "Paperclip không làm việc thay bạn.",
+              "from": 9,
+              "to": 60
+            }
+          ]
+        },
+        {
+          "text": "Nó giúp bạn quản lý những AI đang làm việc thay bạn.",
+          "audio": "audio/8d1b7b3c2943.wav",
+          "from": 67,
+          "durationInFrames": 84,
+          "subs": [
+            {
+              "text": "Nó giúp bạn quản lý những",
+              "from": 67,
+              "to": 108
+            },
+            {
+              "text": "AI đang làm việc thay bạn.",
+              "from": 108,
+              "to": 151
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "KemJin News",
+    "tagline": "Tin tức ngắn gọn, dễ hiểu",
+    "outro": {
+      "from": 4400,
+      "durationInFrames": 264,
+      "title": "Cảm ơn bạn đã xem hết video!",
+      "subtitle": "Đăng ký để không bỏ lỡ các tin tức mới nhất",
+      "sentences": [
+        {
+          "text": "Cảm ơn bạn đã xem hết video.",
+          "audio": "audio/529dabe56e57.wav",
+          "from": 18,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "Cảm ơn bạn đã xem hết video.",
+              "from": 18,
+              "to": 71
+            }
+          ]
+        },
+        {
+          "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh để không bỏ lỡ những video hữu ích nhé!",
+          "audio": "audio/d78aa3b47b5c.wav",
+          "from": 78,
+          "durationInFrames": 149,
+          "subs": [
+            {
+              "text": "Đừng quên bấm thích, bình luận,",
+              "from": 78,
+              "to": 128
+            },
+            {
+              "text": "chia sẻ và đăng ký kênh để không",
+              "from": 128,
+              "to": 179
+            },
+            {
+              "text": "bỏ lỡ những video hữu ích nhé!",
+              "from": 179,
+              "to": 227
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "audio": {
+    "music": true,
+    "musicVolume": 0.1,
+    "musicDuck": 0.45,
+    "sfx": true,
+    "sfxVolume": 1
+  }
+}

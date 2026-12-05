@@ -1,0 +1,129 @@
+{
+  "title": "Paperclip: quản lý cả đội nhân viên AI",
+  "thumbnail": { "title": "Paperclip: Biến AI thành *cả công ty*", "icon": "paperclip", "tag": "Thư Viện AI" },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Bạn đang dùng nhiều trợ lý AI cùng lúc, và bắt đầu thấy rối? Một dự án mã nguồn mở muốn biến chúng thành cả một công ty. Tên nó là Paperclip.",
+      "visual": { "type": "title", "title": "Paperclip: *Công ty* của các AI", "subtitle": "Mã nguồn mở · Quản lý đội agent AI", "icon": "paperclip" }
+    },
+    {
+      "id": "s02",
+      "narration": "Paperclip là ứng dụng giúp bạn quản lý cả một đội nhân viên AI. Nhóm phát triển ví von: nếu mỗi agent AI là một nhân viên, thì Paperclip chính là công ty.",
+      "visual": { "type": "icon", "icon": "building", "title": "Agent AI = *nhân viên*", "caption": "Paperclip = cả công ty" }
+    },
+    {
+      "id": "s03",
+      "narration": "Vậy nó giải quyết vấn đề gì? Khi chạy nhiều agent AI, bạn dễ mất dấu việc nào đang làm, chi phí tăng vọt, và phải canh chừng từng agent. Những việc định kỳ cũng phải tự tay nhắc lại mỗi lần. Paperclip gom tất cả về một chỗ.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi dùng *nhiều AI*",
+        "items": [
+          { "icon": "eye-off", "text": "Mất dấu *việc đang làm*" },
+          { "icon": "trending-up", "text": "Chi phí *tăng vọt*" },
+          { "icon": "repeat", "text": "Việc định kỳ *nhắc tay*" },
+          { "icon": "layers", "text": "Paperclip *gom về một chỗ*" }
+        ],
+        "revealAt": [1, 1, 2, 3]
+      }
+    },
+    {
+      "id": "s04",
+      "narration": "Có bốn ý tưởng chính. Một: sơ đồ tổ chức. Bạn chọn agent mình thích, như Claude Code, Codex hay Cursor, rồi xếp chúng vào sơ đồ như một công ty thật.",
+      "visual": { "type": "icon", "icon": "network", "title": "#1 *Sơ đồ tổ chức*", "caption": "Claude Code · Codex · Cursor…" }
+    },
+    {
+      "id": "s05",
+      "narration": "Hai: mục tiêu. Mỗi nhiệm vụ đều gắn với mục tiêu chung của tổ chức. Ba: nhịp tim. Agent tự thức dậy khi được giao việc, có tin nhắn mới, hoặc đến giờ hẹn.",
+      "visual": {
+        "type": "bullets",
+        "items": [
+          { "icon": "target", "text": "#2 *Mục tiêu* chung" },
+          { "icon": "heart-pulse", "text": "#3 *Nhịp tim*: tự thức dậy" }
+        ],
+        "revealAt": [0, 2]
+      }
+    },
+    {
+      "id": "s06",
+      "narration": "Bốn: ngân sách. Bạn đặt hạn mức chi phí cho từng agent, chạm giới hạn là agent tự dừng. Ngoài ra còn có các bước duyệt, để con người kiểm tra trước những việc quan trọng.",
+      "visual": { "type": "icon", "icon": "wallet", "title": "#4 *Ngân sách*", "caption": "Chạm hạn mức là tự dừng · Có bước duyệt" }
+    },
+    {
+      "id": "s07",
+      "narration": "Hãy hình dung một ví dụ. Bạn đặt mục tiêu: ra mắt một sản phẩm mới. Một agent nghiên cứu thị trường, một agent viết mã, một agent soạn nội dung quảng bá.",
+      "visual": {
+        "type": "steps",
+        "heading": "Ví dụ: *ra mắt sản phẩm*",
+        "steps": ["Đặt *mục tiêu*", "Nghiên cứu · *Viết mã* · Nội dung"],
+        "revealAt": [1, 2]
+      }
+    },
+    {
+      "id": "s08",
+      "narration": "Mỗi agent tự nhận việc, làm việc, và báo cáo trong luồng nhiệm vụ của mình. Mọi hoạt động đều được ghi lại, nên bạn luôn biết ai đã làm gì. Việc quan trọng sẽ chờ bạn duyệt, còn chi phí luôn nằm trong ngân sách.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Mỗi agent *tự vận hành*",
+        "items": [
+          { "icon": "list-checks", "text": "Tự *nhận việc*, báo cáo" },
+          { "icon": "list-clock", "text": "Mọi hoạt động *được ghi lại*" },
+          { "icon": "shield-check", "text": "Việc quan trọng *chờ duyệt*" }
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "narration": "Paperclip còn kết nối được với GitHub, Notion và nhiều công cụ khác. Các agent cũng có thể chạy trong môi trường tách biệt trên đám mây, thay vì trên máy của bạn.",
+      "visual": { "type": "icon", "icon": "plug", "title": "Kết nối *GitHub, Notion*…", "caption": "Chạy agent tách biệt trên đám mây" }
+    },
+    {
+      "id": "s10",
+      "narration": "Bạn có thể lên lịch cho các công việc lặp lại, và dùng những đội agent dựng sẵn để bắt đầu nhanh hơn. Chỉ một lần cài đặt, bạn có thể chạy nhiều tổ chức cùng lúc. Ứng dụng còn dùng tốt trên điện thoại, để bạn theo dõi đội AI của mình mọi lúc.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Còn *nhiều hơn*",
+        "items": [
+          { "icon": "calendar-clock", "text": "Lên lịch *việc lặp lại*" },
+          { "icon": "users", "text": "Đội agent *dựng sẵn*" },
+          { "icon": "building", "text": "Nhiều *tổ chức* cùng lúc" },
+          { "icon": "smartphone", "text": "Dùng trên *điện thoại*" }
+        ],
+        "revealAt": [0, 0, 1, 2]
+      }
+    },
+    {
+      "id": "s11",
+      "narration": "Và Paperclip không chỉ dành cho lập trình. Nó còn dùng được cho nghiên cứu, vận hành hay sản xuất nội dung.",
+      "visual": { "type": "icon", "icon": "briefcase", "title": "Không chỉ *lập trình*", "caption": "Nghiên cứu · Vận hành · Nội dung" }
+    },
+    {
+      "id": "s12",
+      "narration": "Cài đặt chỉ cần một câu lệnh. Ứng dụng chạy ngay trên máy của bạn, với cơ sở dữ liệu đi kèm sẵn.",
+      "visual": { "type": "icon", "icon": "terminal", "title": "Cài bằng *1 câu lệnh*", "caption": "Chạy trên máy · Có sẵn cơ sở dữ liệu" }
+    },
+    {
+      "id": "s13",
+      "narration": "Dự án dùng giấy phép MIT, và tính đến đầu tháng 12 năm 2026, đã có gần 120 nghìn sao trên GitHub. Nhóm phát triển cho biết đã hợp nhất hơn 2.700 lượt đóng góp mã.",
+      "visual": { "type": "stat", "value": 120, "prefix": "~", "suffix": "K", "label": "sao *GitHub* · giấy phép MIT", "icon": "star", "items": ["2.700+ lượt đóng góp mã"] }
+    },
+    {
+      "id": "s14",
+      "narration": "Tuy vậy, Paperclip không tự cài các agent AI, bạn vẫn phải tự chuẩn bị chúng. Một số tính năng như trò chuyện với agent hay bộ nhớ vẫn đang được phát triển. Và tính năng gửi dữ liệu sử dụng được bật sẵn, bạn nên tắt nếu cần riêng tư.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Cần *lưu ý*",
+        "items": [
+          { "icon": "wrench", "text": "Tự *chuẩn bị* agent" },
+          { "icon": "construction", "text": "Chat, bộ nhớ *đang phát triển*" },
+          { "icon": "eye", "text": "Dữ liệu sử dụng *bật sẵn*" }
+        ]
+      }
+    },
+    {
+      "id": "s15",
+      "narration": "Paperclip không làm việc thay bạn. Nó giúp bạn quản lý những AI đang làm việc thay bạn.",
+      "visual": { "type": "quote", "text": "Không làm thay bạn, mà giúp bạn *quản lý AI*." }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+projects/*/audio/
+projects/*/out/
+projects/*/timeline.json
+.env

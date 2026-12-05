@@ -1,0 +1,1150 @@
+{
+  "title": "Ponytail: để AI viết ít mã hơn",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "theme": {
+    "background": [
+      "#FAF9F5",
+      "#F3EEE6"
+    ],
+    "accent": "#D97757",
+    "secondary": "#141413",
+    "text": "#141413",
+    "muted": "#5E5D59",
+    "card": "#FFFFFF",
+    "border": "#E8E6DC",
+    "track": "#E8E6DC",
+    "subtitleBg": "rgba(20,20,19,0.88)",
+    "subtitleText": "#FAF9F5",
+    "onAccent": "#FFFFFF",
+    "good": "#D97757",
+    "bad": "#87867F"
+  },
+  "subtitles": true,
+  "totalFrames": 4684,
+  "scenes": [
+    {
+      "id": "s01",
+      "visual": {
+        "type": "compare",
+        "heading": "Làm một *ô chọn ngày*",
+        "left": {
+          "title": "AI thông thường",
+          "icon": "file-code",
+          "items": [
+            "*335* dòng mã"
+          ]
+        },
+        "right": {
+          "title": "AI + Ponytail",
+          "icon": "sofa",
+          "items": [
+            "*10* dòng mã"
+          ]
+        }
+      },
+      "from": 0,
+      "durationInFrames": 309,
+      "sentences": [
+        {
+          "text": "Bạn nhờ AI làm một ô chọn ngày cho trang web.",
+          "audio": "audio/9e777c97fa1c.wav",
+          "from": 9,
+          "durationInFrames": 75,
+          "subs": [
+            {
+              "text": "Bạn nhờ AI làm một ô",
+              "from": 9,
+              "to": 43
+            },
+            {
+              "text": "chọn ngày cho trang web.",
+              "from": 43,
+              "to": 84
+            }
+          ]
+        },
+        {
+          "text": "Nó có thể viết cho bạn 335 dòng mã.",
+          "audio": "audio/adeb725c6f09.wav",
+          "from": 91,
+          "durationInFrames": 80,
+          "subs": [
+            {
+              "text": "Nó có thể viết cho bạn 335 dòng mã.",
+              "from": 91,
+              "to": 171
+            }
+          ]
+        },
+        {
+          "text": "Cùng yêu cầu đó, khi được cài Ponytail, AI chỉ viết đúng 10 dòng.",
+          "audio": "audio/3343dca50704.wav",
+          "from": 178,
+          "durationInFrames": 113,
+          "subs": [
+            {
+              "text": "Cùng yêu cầu đó, khi được cài Ponytail,",
+              "from": 178,
+              "to": 247
+            },
+            {
+              "text": "AI chỉ viết đúng 10 dòng.",
+              "from": 247,
+              "to": 291
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "visual": {
+        "type": "title",
+        "title": "*Ponytail*: AI lười mà giỏi?",
+        "subtitle": "Hơn 200 nghìn sao trên GitHub",
+        "icon": "star"
+      },
+      "from": 309,
+      "durationInFrames": 210,
+      "sentences": [
+        {
+          "text": "Ponytail là dự án mã nguồn mở đang có hơn 200 nghìn sao trên GitHub.",
+          "audio": "audio/fa1259960aab.wav",
+          "from": 9,
+          "durationInFrames": 111,
+          "subs": [
+            {
+              "text": "Ponytail là dự án mã nguồn mở đang",
+              "from": 9,
+              "to": 65
+            },
+            {
+              "text": "có hơn 200 nghìn sao trên GitHub.",
+              "from": 65,
+              "to": 120
+            }
+          ]
+        },
+        {
+          "text": "Vậy nó là gì, và có nên dùng không?",
+          "audio": "audio/f9d8a6699228.wav",
+          "from": 127,
+          "durationInFrames": 65,
+          "subs": [
+            {
+              "text": "Vậy nó là gì, và có nên dùng không?",
+              "from": 127,
+              "to": 192
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "visual": {
+        "type": "icon",
+        "icon": "bot",
+        "title": "Lập trình viên *lão làng*, lười nhất phòng",
+        "caption": "Claude Code · Codex · Cursor"
+      },
+      "from": 519,
+      "durationInFrames": 294,
+      "sentences": [
+        {
+          "text": "Ponytail là một bộ chỉ dẫn, gắn vào các trợ lý lập trình AI như Claude Code, Codex hay Cursor.",
+          "audio": "audio/e4a8d0e0b595.wav",
+          "from": 9,
+          "durationInFrames": 166,
+          "subs": [
+            {
+              "text": "Ponytail là một bộ chỉ dẫn,",
+              "from": 9,
+              "to": 58
+            },
+            {
+              "text": "gắn vào các trợ lý lập",
+              "from": 58,
+              "to": 98
+            },
+            {
+              "text": "trình AI như Claude Code,",
+              "from": 98,
+              "to": 144
+            },
+            {
+              "text": "Codex hay Cursor.",
+              "from": 144,
+              "to": 175
+            }
+          ]
+        },
+        {
+          "text": "Nó biến AI thành một lập trình viên lão làng, lười nhất phòng.",
+          "audio": "audio/9aae4ccca08c.wav",
+          "from": 182,
+          "durationInFrames": 94,
+          "subs": [
+            {
+              "text": "Nó biến AI thành một",
+              "from": 182,
+              "to": 213
+            },
+            {
+              "text": "lập trình viên lão làng,",
+              "from": 213,
+              "to": 251
+            },
+            {
+              "text": "lười nhất phòng.",
+              "from": 251,
+              "to": 276
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "visual": {
+        "type": "quote",
+        "text": "Đoạn mã tốt nhất là đoạn mã *không bao giờ phải viết*."
+      },
+      "from": 813,
+      "durationInFrames": 135,
+      "sentences": [
+        {
+          "text": "Triết lý rất đơn giản: đoạn mã tốt nhất là đoạn mã không bao giờ phải viết.",
+          "audio": "audio/e8b430548782.wav",
+          "from": 9,
+          "durationInFrames": 108,
+          "subs": [
+            {
+              "text": "Triết lý rất đơn giản:",
+              "from": 9,
+              "to": 42
+            },
+            {
+              "text": "đoạn mã tốt nhất là đoạn",
+              "from": 42,
+              "to": 77
+            },
+            {
+              "text": "mã không bao giờ phải viết.",
+              "from": 77,
+              "to": 117
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "visual": {
+        "type": "icon",
+        "icon": "package-plus",
+        "title": "AI hay *viết thừa*",
+        "caption": "Cài thêm thư viện, tự dựng cả cuốn lịch"
+      },
+      "from": 948,
+      "durationInFrames": 256,
+      "sentences": [
+        {
+          "text": "Vì sao lại cần lười?",
+          "audio": "audio/4065e9195a19.wav",
+          "from": 9,
+          "durationInFrames": 34,
+          "subs": [
+            {
+              "text": "Vì sao lại cần lười?",
+              "from": 9,
+              "to": 43
+            }
+          ]
+        },
+        {
+          "text": "Vì trợ lý AI thường viết thừa.",
+          "audio": "audio/5c0c272928ef.wav",
+          "from": 50,
+          "durationInFrames": 51,
+          "subs": [
+            {
+              "text": "Vì trợ lý AI thường viết thừa.",
+              "from": 50,
+              "to": 101
+            }
+          ]
+        },
+        {
+          "text": "Được nhờ làm ô chọn ngày, nó cài thêm thư viện, hoặc tự dựng cả một cuốn lịch từ đầu.",
+          "audio": "audio/b8f814e3a37b.wav",
+          "from": 108,
+          "durationInFrames": 130,
+          "subs": [
+            {
+              "text": "Được nhờ làm ô chọn ngày,",
+              "from": 108,
+              "to": 147
+            },
+            {
+              "text": "nó cài thêm thư viện,",
+              "from": 147,
+              "to": 180
+            },
+            {
+              "text": "hoặc tự dựng cả một cuốn lịch từ đầu.",
+              "from": 180,
+              "to": 238
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "visual": {
+        "type": "bullets",
+        "heading": "Mã càng nhiều…",
+        "items": [
+          {
+            "icon": "eye",
+            "text": "Càng tốn *công đọc*"
+          },
+          {
+            "icon": "wallet",
+            "text": "Càng tốn *tiền* chạy AI"
+          },
+          {
+            "icon": "bug",
+            "text": "Càng nhiều *lỗi tiềm ẩn*"
+          }
+        ],
+        "revealAt": [
+          0,
+          0,
+          0
+        ]
+      },
+      "from": 1204,
+      "durationInFrames": 159,
+      "sentences": [
+        {
+          "text": "Mã càng nhiều thì càng tốn công đọc, càng tốn tiền chạy AI, và càng nhiều lỗi tiềm ẩn.",
+          "audio": "audio/2b3a1072d6f8.wav",
+          "from": 9,
+          "durationInFrames": 132,
+          "subs": [
+            {
+              "text": "Mã càng nhiều thì càng tốn công đọc,",
+              "from": 9,
+              "to": 66
+            },
+            {
+              "text": "càng tốn tiền chạy AI,",
+              "from": 66,
+              "to": 100
+            },
+            {
+              "text": "và càng nhiều lỗi tiềm ẩn.",
+              "from": 100,
+              "to": 141
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "visual": {
+        "type": "icon",
+        "icon": "book-open",
+        "title": "Trước tiên: *đọc hiểu*",
+        "caption": "Vấn đề và phần mã liên quan"
+      },
+      "from": 1363,
+      "durationInFrames": 203,
+      "sentences": [
+        {
+          "text": "Ponytail xử lý việc này bằng một chiếc thang.",
+          "audio": "audio/aa3c5481179e.wav",
+          "from": 9,
+          "durationInFrames": 77,
+          "subs": [
+            {
+              "text": "Ponytail xử lý việc này",
+              "from": 9,
+              "to": 49
+            },
+            {
+              "text": "bằng một chiếc thang.",
+              "from": 49,
+              "to": 86
+            }
+          ]
+        },
+        {
+          "text": "Trước tiên, AI phải đọc hiểu vấn đề và phần mã liên quan.",
+          "audio": "audio/e0d9b5f7ce11.wav",
+          "from": 93,
+          "durationInFrames": 92,
+          "subs": [
+            {
+              "text": "Trước tiên,",
+              "from": 93,
+              "to": 111
+            },
+            {
+              "text": "AI phải đọc hiểu vấn đề",
+              "from": 111,
+              "to": 150
+            },
+            {
+              "text": "và phần mã liên quan.",
+              "from": 150,
+              "to": 185
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "visual": {
+        "type": "steps",
+        "heading": "Chiếc thang *Ponytail*",
+        "steps": [
+          "Có *thật sự cần*?",
+          "Dự án *có sẵn* chưa?",
+          "Thư viện chuẩn, *trình duyệt*?",
+          "Viết *một dòng* được không?"
+        ]
+      },
+      "from": 1566,
+      "durationInFrames": 273,
+      "sentences": [
+        {
+          "text": "Sau đó tự hỏi: tính năng này có thật sự cần không?",
+          "audio": "audio/e575e37d59b4.wav",
+          "from": 9,
+          "durationInFrames": 82,
+          "subs": [
+            {
+              "text": "Sau đó tự hỏi:",
+              "from": 9,
+              "to": 32
+            },
+            {
+              "text": "tính năng này có thật sự cần không?",
+              "from": 32,
+              "to": 91
+            }
+          ]
+        },
+        {
+          "text": "Dự án đã có sẵn chưa?",
+          "audio": "audio/3081f258682d.wav",
+          "from": 98,
+          "durationInFrames": 41,
+          "subs": [
+            {
+              "text": "Dự án đã có sẵn chưa?",
+              "from": 98,
+              "to": 139
+            }
+          ]
+        },
+        {
+          "text": "Thư viện chuẩn hay trình duyệt có làm được không?",
+          "audio": "audio/ebab81c67059.wav",
+          "from": 146,
+          "durationInFrames": 63,
+          "subs": [
+            {
+              "text": "Thư viện chuẩn hay trình",
+              "from": 146,
+              "to": 178
+            },
+            {
+              "text": "duyệt có làm được không?",
+              "from": 178,
+              "to": 209
+            }
+          ]
+        },
+        {
+          "text": "Viết một dòng có được không?",
+          "audio": "audio/e0a958cdb306.wav",
+          "from": 216,
+          "durationInFrames": 39,
+          "subs": [
+            {
+              "text": "Viết một dòng có được không?",
+              "from": 216,
+              "to": 255
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "visual": {
+        "type": "icon",
+        "icon": "flask-conical",
+        "title": "Viết *tối thiểu*",
+        "caption": "Có logic thì kèm một bài kiểm thử nhỏ"
+      },
+      "from": 1839,
+      "durationInFrames": 191,
+      "sentences": [
+        {
+          "text": "Chỉ khi tất cả đều không, AI mới viết phần tối thiểu.",
+          "audio": "audio/93ce7bf9c604.wav",
+          "from": 9,
+          "durationInFrames": 84,
+          "subs": [
+            {
+              "text": "Chỉ khi tất cả đều không,",
+              "from": 9,
+              "to": 49
+            },
+            {
+              "text": "AI mới viết phần tối thiểu.",
+              "from": 49,
+              "to": 93
+            }
+          ]
+        },
+        {
+          "text": "Nếu có logic, nó để lại một bài kiểm thử nhỏ.",
+          "audio": "audio/b6e76a624bcb.wav",
+          "from": 100,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Nếu có logic,",
+              "from": 100,
+              "to": 121
+            },
+            {
+              "text": "nó để lại một bài kiểm thử nhỏ.",
+              "from": 121,
+              "to": 172
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "visual": {
+        "type": "stat",
+        "value": 10,
+        "suffix": " dòng",
+        "label": "Ô nhập liệu có sẵn + *lịch của trình duyệt*",
+        "icon": "calendar-days"
+      },
+      "from": 2030,
+      "durationInFrames": 196,
+      "sentences": [
+        {
+          "text": "Với ô chọn ngày, dự án đã có sẵn ô nhập liệu, trình duyệt đã có sẵn lịch.",
+          "audio": "audio/350da69c5e1b.wav",
+          "from": 9,
+          "durationInFrames": 118,
+          "subs": [
+            {
+              "text": "Với ô chọn ngày,",
+              "from": 9,
+              "to": 36
+            },
+            {
+              "text": "dự án đã có sẵn ô nhập liệu,",
+              "from": 36,
+              "to": 82
+            },
+            {
+              "text": "trình duyệt đã có sẵn lịch.",
+              "from": 82,
+              "to": 127
+            }
+          ]
+        },
+        {
+          "text": "Ghép lại, chỉ còn 10 dòng.",
+          "audio": "audio/64a32e2183f0.wav",
+          "from": 134,
+          "durationInFrames": 44,
+          "subs": [
+            {
+              "text": "Ghép lại, chỉ còn 10 dòng.",
+              "from": 134,
+              "to": 178
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "visual": {
+        "type": "chart",
+        "heading": "Giảm so với *không dùng*",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Lượng mã",
+            "value": 53
+          },
+          {
+            "label": "Thời gian",
+            "value": 41
+          },
+          {
+            "label": "Chi phí",
+            "value": 26
+          },
+          {
+            "label": "Token đầu ra",
+            "value": 45
+          }
+        ],
+        "revealAt": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "from": 2226,
+      "durationInFrames": 421,
+      "sentences": [
+        {
+          "text": "Kết quả ra sao?",
+          "audio": "audio/a69afd9cd24b.wav",
+          "from": 9,
+          "durationInFrames": 32,
+          "subs": [
+            {
+              "text": "Kết quả ra sao?",
+              "from": 9,
+              "to": 41
+            }
+          ]
+        },
+        {
+          "text": "Theo đo đạc của chính tác giả trên 39 bài toán, phiên bản 5 giúp AI viết ít hơn 53% mã, tốn ít hơn 41% thời gian, rẻ hơn 26%, và ít hơn 45% token đầu ra.",
+          "audio": "audio/228b7bdde689.wav",
+          "from": 48,
+          "durationInFrames": 356,
+          "subs": [
+            {
+              "text": "Theo đo đạc của chính",
+              "from": 48,
+              "to": 98
+            },
+            {
+              "text": "tác giả trên 39 bài toán,",
+              "from": 98,
+              "to": 158
+            },
+            {
+              "text": "phiên bản 5 giúp AI viết ít hơn 53% mã,",
+              "from": 158,
+              "to": 251
+            },
+            {
+              "text": "tốn ít hơn 41% thời gian, rẻ hơn 26%,",
+              "from": 251,
+              "to": 339
+            },
+            {
+              "text": "và ít hơn 45% token đầu ra.",
+              "from": 339,
+              "to": 404
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "visual": {
+        "type": "stat",
+        "value": 98,
+        "suffix": "%",
+        "label": "logic rủi ro *có kiểm thử*",
+        "icon": "shield-check",
+        "items": [
+          "Không dùng: 68%"
+        ]
+      },
+      "from": 2647,
+      "durationInFrames": 265,
+      "sentences": [
+        {
+          "text": "Điều quan trọng là ít mã nhưng không ẩu.",
+          "audio": "audio/13692451fba2.wav",
+          "from": 9,
+          "durationInFrames": 65,
+          "subs": [
+            {
+              "text": "Điều quan trọng là ít mã nhưng không ẩu.",
+              "from": 9,
+              "to": 74
+            }
+          ]
+        },
+        {
+          "text": "98% đoạn logic rủi ro có kèm bài kiểm thử, so với 68% khi không dùng.",
+          "audio": "audio/67548cb99638.wav",
+          "from": 81,
+          "durationInFrames": 166,
+          "subs": [
+            {
+              "text": "98% đoạn logic rủi ro có kèm bài kiểm thử,",
+              "from": 81,
+              "to": 184
+            },
+            {
+              "text": "so với 68% khi không dùng.",
+              "from": 184,
+              "to": 247
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "visual": {
+        "type": "bullets",
+        "heading": "Không bao giờ *cắt bỏ*",
+        "items": [
+          {
+            "icon": "list-checks",
+            "text": "Kiểm tra *đầu vào*"
+          },
+          {
+            "icon": "bug-off",
+            "text": "Xử lý *lỗi*"
+          },
+          {
+            "icon": "shield-lock",
+            "text": "*Bảo mật*"
+          },
+          {
+            "icon": "hand-helping",
+            "text": "Khả năng *tiếp cận*"
+          }
+        ],
+        "revealAt": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "from": 2912,
+      "durationInFrames": 167,
+      "sentences": [
+        {
+          "text": "Kiểm tra dữ liệu đầu vào, xử lý lỗi, bảo mật và khả năng tiếp cận không bao giờ bị cắt bỏ.",
+          "audio": "audio/ce7e87f4eab0.wav",
+          "from": 9,
+          "durationInFrames": 140,
+          "subs": [
+            {
+              "text": "Kiểm tra dữ liệu đầu vào, xử lý lỗi,",
+              "from": 9,
+              "to": 66
+            },
+            {
+              "text": "bảo mật và khả năng tiếp",
+              "from": 66,
+              "to": 104
+            },
+            {
+              "text": "cận không bao giờ bị cắt bỏ.",
+              "from": 104,
+              "to": 149
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "visual": {
+        "type": "icon",
+        "icon": "search-code",
+        "title": "Lệnh *duyệt mã* và *rà soát*",
+        "caption": "Chỉ ra việc cần sửa trước"
+      },
+      "from": 3079,
+      "durationInFrames": 159,
+      "sentences": [
+        {
+          "text": "Ponytail còn có lệnh duyệt mã, và lệnh rà soát cả dự án để chỉ ra việc cần sửa trước.",
+          "audio": "audio/e37cda422492.wav",
+          "from": 9,
+          "durationInFrames": 132,
+          "subs": [
+            {
+              "text": "Ponytail còn có lệnh duyệt mã,",
+              "from": 9,
+              "to": 57
+            },
+            {
+              "text": "và lệnh rà soát cả dự án để",
+              "from": 57,
+              "to": 100
+            },
+            {
+              "text": "chỉ ra việc cần sửa trước.",
+              "from": 100,
+              "to": 141
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi nào *nên dùng*?",
+        "items": [
+          {
+            "icon": "layers",
+            "text": "AI hay *làm phức tạp*"
+          },
+          {
+            "icon": "folder-code",
+            "text": "Dự án *có sẵn*"
+          },
+          {
+            "icon": "piggy-bank",
+            "text": "Tiết kiệm *chi phí, thời gian*"
+          },
+          {
+            "icon": "user-check",
+            "text": "Cần *duyệt mã* khó tính"
+          }
+        ]
+      },
+      "from": 3238,
+      "durationInFrames": 513,
+      "sentences": [
+        {
+          "text": "Vậy khi nào nên dùng Ponytail?",
+          "audio": "audio/db5cc55f6866.wav",
+          "from": 9,
+          "durationInFrames": 51,
+          "subs": [
+            {
+              "text": "Vậy khi nào nên dùng Ponytail?",
+              "from": 9,
+              "to": 60
+            }
+          ]
+        },
+        {
+          "text": "Khi trợ lý AI hay làm phức tạp vấn đề, thêm thư viện, thêm lớp trừu tượng không ai yêu cầu.",
+          "audio": "audio/2a34ba7dd01f.wav",
+          "from": 67,
+          "durationInFrames": 128,
+          "subs": [
+            {
+              "text": "Khi trợ lý AI hay làm phức tạp vấn đề,",
+              "from": 67,
+              "to": 122
+            },
+            {
+              "text": "thêm thư viện,",
+              "from": 122,
+              "to": 142
+            },
+            {
+              "text": "thêm lớp trừu tượng không ai yêu cầu.",
+              "from": 142,
+              "to": 195
+            }
+          ]
+        },
+        {
+          "text": "Khi bạn làm trên một dự án có sẵn, và muốn AI tận dụng những gì đã có.",
+          "audio": "audio/f9d6d683736a.wav",
+          "from": 202,
+          "durationInFrames": 104,
+          "subs": [
+            {
+              "text": "Khi bạn làm trên một dự án có sẵn,",
+              "from": 202,
+              "to": 253
+            },
+            {
+              "text": "và muốn AI tận dụng những gì đã có.",
+              "from": 253,
+              "to": 306
+            }
+          ]
+        },
+        {
+          "text": "Khi bạn muốn tiết kiệm chi phí và thời gian chạy AI.",
+          "audio": "audio/57cc05610a3a.wav",
+          "from": 312,
+          "durationInFrames": 77,
+          "subs": [
+            {
+              "text": "Khi bạn muốn tiết kiệm chi",
+              "from": 312,
+              "to": 351
+            },
+            {
+              "text": "phí và thời gian chạy AI.",
+              "from": 351,
+              "to": 389
+            }
+          ]
+        },
+        {
+          "text": "Và khi bạn cần một người duyệt mã khó tính trước khi đưa sản phẩm lên.",
+          "audio": "audio/f64a1c685324.wav",
+          "from": 397,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Và khi bạn cần một người duyệt mã",
+              "from": 397,
+              "to": 444
+            },
+            {
+              "text": "khó tính trước khi đưa sản phẩm lên.",
+              "from": 444,
+              "to": 496
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "visual": {
+        "type": "steps",
+        "heading": "*Ba mức* độ",
+        "steps": [
+          "*Nhẹ*: gợi ý cách gọn hơn",
+          "*Mặc định*: đủ quy tắc",
+          "*Cao nhất*: phản biện yêu cầu"
+        ]
+      },
+      "from": 3751,
+      "durationInFrames": 302,
+      "sentences": [
+        {
+          "text": "Ponytail có ba mức.",
+          "audio": "audio/af341558acfc.wav",
+          "from": 9,
+          "durationInFrames": 36,
+          "subs": [
+            {
+              "text": "Ponytail có ba mức.",
+              "from": 9,
+              "to": 45
+            }
+          ]
+        },
+        {
+          "text": "Mức nhẹ vẫn làm đúng yêu cầu, chỉ gợi ý cách gọn hơn.",
+          "audio": "audio/95d8050cbf67.wav",
+          "from": 53,
+          "durationInFrames": 82,
+          "subs": [
+            {
+              "text": "Mức nhẹ vẫn làm đúng yêu cầu,",
+              "from": 53,
+              "to": 99
+            },
+            {
+              "text": "chỉ gợi ý cách gọn hơn.",
+              "from": 99,
+              "to": 135
+            }
+          ]
+        },
+        {
+          "text": "Mức mặc định áp dụng đủ các quy tắc trên.",
+          "audio": "audio/66da7194bd46.wav",
+          "from": 142,
+          "durationInFrames": 68,
+          "subs": [
+            {
+              "text": "Mức mặc định áp dụng đủ các quy tắc trên.",
+              "from": 142,
+              "to": 210
+            }
+          ]
+        },
+        {
+          "text": "Mức cao nhất còn phản biện cả yêu cầu của bạn.",
+          "audio": "audio/b01f0807d2b5.wav",
+          "from": 216,
+          "durationInFrames": 68,
+          "subs": [
+            {
+              "text": "Mức cao nhất còn phản",
+              "from": 216,
+              "to": 248
+            },
+            {
+              "text": "biện cả yêu cầu của bạn.",
+              "from": 248,
+              "to": 284
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "visual": {
+        "type": "icon",
+        "icon": "shield-exclamation-point",
+        "title": "Chỉ cài từ *kho chính thức*",
+        "caption": "DietrichGebert/ponytail"
+      },
+      "from": 4053,
+      "durationInFrames": 157,
+      "sentences": [
+        {
+          "text": "Lưu ý: chỉ nên cài Ponytail từ kho chính thức trên GitHub, để tránh bản giả mạo.",
+          "audio": "audio/52e83904f9a8.wav",
+          "from": 9,
+          "durationInFrames": 130,
+          "subs": [
+            {
+              "text": "Lưu ý:",
+              "from": 9,
+              "to": 19
+            },
+            {
+              "text": "chỉ nên cài Ponytail từ",
+              "from": 19,
+              "to": 58
+            },
+            {
+              "text": "kho chính thức trên GitHub,",
+              "from": 58,
+              "to": 104
+            },
+            {
+              "text": "để tránh bản giả mạo.",
+              "from": 104,
+              "to": 139
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "visual": {
+        "type": "quote",
+        "text": "Viết ít hơn, nhưng *không cẩu thả*."
+      },
+      "from": 4210,
+      "durationInFrames": 210,
+      "sentences": [
+        {
+          "text": "Viết ít hơn, nhưng không cẩu thả.",
+          "audio": "audio/3926c1346197.wav",
+          "from": 9,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "Viết ít hơn, nhưng không cẩu thả.",
+              "from": 9,
+              "to": 62
+            }
+          ]
+        },
+        {
+          "text": "Đó là cách lập trình viên lão làng làm việc, và giờ AI cũng có thể làm như vậy.",
+          "audio": "audio/feed2a2766fe.wav",
+          "from": 69,
+          "durationInFrames": 123,
+          "subs": [
+            {
+              "text": "Đó là cách lập trình viên lão làng làm việc,",
+              "from": 69,
+              "to": 138
+            },
+            {
+              "text": "và giờ AI cũng có thể làm như vậy.",
+              "from": 138,
+              "to": 192
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "KemJin News",
+    "tagline": "Tin tức ngắn gọn, dễ hiểu",
+    "outro": {
+      "from": 4420,
+      "durationInFrames": 264,
+      "title": "Cảm ơn bạn đã xem hết video!",
+      "subtitle": "Đăng ký để không bỏ lỡ các tin tức mới nhất",
+      "sentences": [
+        {
+          "text": "Cảm ơn bạn đã xem hết video.",
+          "audio": "audio/529dabe56e57.wav",
+          "from": 18,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "Cảm ơn bạn đã xem hết video.",
+              "from": 18,
+              "to": 71
+            }
+          ]
+        },
+        {
+          "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh để không bỏ lỡ những video hữu ích nhé!",
+          "audio": "audio/d78aa3b47b5c.wav",
+          "from": 78,
+          "durationInFrames": 149,
+          "subs": [
+            {
+              "text": "Đừng quên bấm thích, bình luận,",
+              "from": 78,
+              "to": 128
+            },
+            {
+              "text": "chia sẻ và đăng ký kênh để không",
+              "from": 128,
+              "to": 179
+            },
+            {
+              "text": "bỏ lỡ những video hữu ích nhé!",
+              "from": 179,
+              "to": 227
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "audio": {
+    "music": true,
+    "musicVolume": 0.1,
+    "musicDuck": 0.45,
+    "sfx": true,
+    "sfxVolume": 1
+  }
+}

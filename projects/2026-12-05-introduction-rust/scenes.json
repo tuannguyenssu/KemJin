@@ -1,0 +1,181 @@
+{
+  "title": "Rust: Vì sao các ông lớn công nghệ chuyển sang?",
+  "thumbnail": { "title": "Vì sao Big Tech *chọn Rust*?", "icon": "cog", "tag": "Lập Trình" },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Bảy mươi phần trăm. Đó là tỷ lệ lỗ hổng bảo mật mà Microsoft thống kê được, và chúng đều đến từ cùng một loại lỗi: lỗi quản lý bộ nhớ.",
+      "visual": { "type": "stat", "value": 70, "suffix": "%", "label": "lỗ hổng bảo mật là *lỗi bộ nhớ*", "icon": "shield-exclamation-point" }
+    },
+    {
+      "id": "s02",
+      "narration": "Để giải quyết vấn đề này, các ông lớn công nghệ đang cùng đặt cược vào một ngôn ngữ lập trình. Tên nó là Rust. Hôm nay, chúng ta sẽ tìm hiểu Rust có gì đặc biệt, và vì sao Google, Microsoft, Amazon, hay cả nhân Linux, đều đang chuyển dần sang nó.",
+      "visual": { "type": "title", "title": "Vì sao Big Tech *chọn Rust*?", "subtitle": "Ưu điểm và làn sóng chuyển đổi", "icon": "cog" }
+    },
+    {
+      "id": "s03",
+      "narration": "Trước hết, hãy nói về vấn đề. Phần lớn phần mềm nền tảng của thế giới, từ hệ điều hành, trình duyệt đến máy chủ, được viết bằng C và C++. Hai ngôn ngữ này rất nhanh, nhưng giao toàn quyền quản lý bộ nhớ cho lập trình viên.",
+      "visual": { "type": "icon", "icon": "code-xml", "title": "C và C++: *nhanh* nhưng *rủi ro*", "caption": "Hệ điều hành · Trình duyệt · Máy chủ" }
+    },
+    {
+      "id": "s04",
+      "narration": "Chỉ cần quên giải phóng bộ nhớ, giải phóng hai lần, hay đọc vượt ra ngoài vùng nhớ, là tin tặc có thể lợi dụng. Theo Microsoft, khoảng 70% lỗ hổng bảo mật được công bố mỗi năm là lỗi an toàn bộ nhớ. Tỷ lệ này gần như không đổi suốt hơn mười năm.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Lỗi bộ nhớ *thường gặp*",
+        "items": [
+          { "icon": "memory-stick", "text": "Quên *giải phóng* bộ nhớ" },
+          { "icon": "copy-x", "text": "Giải phóng *hai lần*" },
+          { "icon": "arrow-right-to-line", "text": "Đọc *vượt* vùng nhớ" },
+          { "icon": "bug", "text": "*~70%* lỗ hổng, hơn 10 năm" }
+        ],
+        "revealAt": [0, 0, 0, 1]
+      }
+    },
+    {
+      "id": "s05",
+      "narration": "Rust ra đời để giải quyết đúng vấn đề đó. Ưu điểm thứ nhất: an toàn bộ nhớ ngay từ lúc biên dịch.",
+      "visual": { "type": "icon", "icon": "shield-check", "title": "#1 *An toàn bộ nhớ*", "caption": "Kiểm tra ngay từ lúc biên dịch" }
+    },
+    {
+      "id": "s06",
+      "narration": "Rust có cơ chế quyền sở hữu. Mỗi vùng nhớ chỉ có một chủ, và trình biên dịch kiểm tra mọi lần mượn dữ liệu. Đoạn mã nào có nguy cơ lỗi bộ nhớ sẽ bị từ chối ngay, trước khi kịp chạy.",
+      "visual": {
+        "type": "steps",
+        "heading": "Cơ chế *quyền sở hữu*",
+        "steps": ["Mỗi vùng nhớ *một chủ*", "Kiểm tra mọi lần *mượn*", "Mã nguy hiểm *bị từ chối*"],
+        "revealAt": [1, 1, 2]
+      }
+    },
+    {
+      "id": "s07",
+      "narration": "Ưu điểm thứ hai: nhanh ngang C và C++. Rust không dùng bộ thu gom rác, nên không có những khoảng dừng bất chợt. Bạn có sự an toàn của ngôn ngữ hiện đại, mà vẫn giữ được tốc độ của ngôn ngữ hệ thống.",
+      "visual": {
+        "type": "compare",
+        "heading": "#2 Nhanh ngang *C và C++*",
+        "left": { "title": "Bộ thu gom rác", "icon": "trash", "items": ["Khoảng dừng bất chợt"], "tone": "bad" },
+        "right": { "title": "Rust", "icon": "zap", "items": ["An toàn hiện đại", "Tốc độ ngôn ngữ hệ thống"], "tone": "good" }
+      }
+    },
+    {
+      "id": "s08",
+      "narration": "Ưu điểm thứ ba: lập trình đa luồng an toàn hơn. Lỗi tranh chấp dữ liệu, vốn rất khó tìm, bị chặn ngay khi biên dịch.",
+      "visual": { "type": "icon", "icon": "git-merge", "title": "#3 Đa luồng *an toàn*", "caption": "Chặn tranh chấp dữ liệu khi biên dịch" }
+    },
+    {
+      "id": "s09",
+      "narration": "Ưu điểm thứ tư: bộ công cụ hiện đại. Rust đi kèm Cargo, giúp quản lý thư viện, biên dịch và kiểm thử chỉ bằng vài câu lệnh.",
+      "visual": {
+        "type": "bullets",
+        "heading": "#4 Bộ công cụ *Cargo*",
+        "items": [
+          { "icon": "package", "text": "Quản lý *thư viện*" },
+          { "icon": "hammer", "text": "*Biên dịch*" },
+          { "icon": "flask-conical", "text": "*Kiểm thử*" }
+        ],
+        "revealAt": [1, 1, 1]
+      }
+    },
+    {
+      "id": "s10",
+      "narration": "Có lẽ vì vậy, trong khảo sát Stack Overflow năm 2025, 72% người từng dùng Rust muốn tiếp tục dùng nó, cao nhất trong các ngôn ngữ.",
+      "visual": { "type": "stat", "value": 72, "suffix": "%", "label": "muốn *tiếp tục dùng* Rust (2025)", "icon": "heart" }
+    },
+    {
+      "id": "s11",
+      "narration": "Vậy các công ty lớn đang làm gì với Rust? Google là ví dụ rõ nhất. Mã mới của Android được ưu tiên viết bằng Rust.",
+      "visual": { "type": "title", "title": "Các ông lớn *làm gì*?", "subtitle": "Google · Microsoft · Amazon · Cloudflare · Linux", "icon": "building" }
+    },
+    {
+      "id": "s12",
+      "narration": "Tháng 11 năm 2025, Google công bố: lần đầu tiên, lỗi an toàn bộ nhớ chiếm dưới 20% tổng số lỗ hổng của Android.",
+      "visual": { "type": "stat", "value": 20, "prefix": "<", "suffix": "%", "label": "lỗ hổng Android là *lỗi bộ nhớ*", "icon": "smartphone" }
+    },
+    {
+      "id": "s13",
+      "narration": "Theo Google, mật độ lỗ hổng bộ nhớ trong mã Rust thấp hơn khoảng một nghìn lần so với C và C++. Không chỉ an toàn hơn, mã Rust còn tốn ít hơn khoảng 25% thời gian duyệt, và với các thay đổi lớn, ít bị rút lại hơn khoảng bốn lần.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Rust trong *Android*",
+        "items": [
+          { "icon": "shield-check", "text": "Lỗi bộ nhớ *ít hơn ~1000 lần*" },
+          { "icon": "eye", "text": "Thời gian duyệt *giảm ~25%*" },
+          { "icon": "undo-2", "text": "Bị rút lại *ít hơn ~4 lần*" }
+        ],
+        "revealAt": [0, 1, 1]
+      }
+    },
+    {
+      "id": "s14",
+      "narration": "Microsoft cũng vào cuộc. Rust đã có mặt trong nhân Windows 11 và nhiều thành phần của nền tảng đám mây Azure. Từ năm 2022, Giám đốc công nghệ của Azure đã kêu gọi ngừng khởi động dự án mới bằng C và C++.",
+      "visual": {
+        "type": "bullets",
+        "heading": "*Microsoft* vào cuộc",
+        "items": [
+          { "icon": "monitor", "text": "Rust trong *nhân Windows 11*" },
+          { "icon": "cloud", "text": "Nhiều thành phần *Azure*" },
+          { "icon": "ban", "text": "Ngừng dự án mới *C và C++*" }
+        ],
+        "revealAt": [1, 1, 2]
+      }
+    },
+    {
+      "id": "s15",
+      "narration": "Amazon dùng Rust để viết Firecracker, công nghệ máy ảo siêu nhẹ chạy bên dưới các dịch vụ đám mây của họ.",
+      "visual": { "type": "icon", "icon": "server", "title": "Amazon: *Firecracker*", "caption": "Máy ảo siêu nhẹ viết bằng Rust" }
+    },
+    {
+      "id": "s16",
+      "narration": "Cloudflare thay máy chủ trung gian cũ bằng một hệ thống mới viết bằng Rust. Hệ thống này dùng ít hơn khoảng 70% CPU và 67% bộ nhớ.",
+      "visual": {
+        "type": "chart",
+        "heading": "Cloudflare: hệ thống mới *tiết kiệm*",
+        "unit": "%",
+        "bars": [
+          { "label": "Giảm CPU", "value": 70 },
+          { "label": "Giảm bộ nhớ", "value": 67 }
+        ],
+        "revealAt": [1, 1]
+      }
+    },
+    {
+      "id": "s17",
+      "narration": "Ngay cả nhân Linux, nền móng của hàng tỷ thiết bị, cũng đã thay đổi. Tháng 12 năm 2025, các nhà phát triển nhân Linux thống nhất: Rust không còn là thử nghiệm, mà là một phần chính thức của nhân.",
+      "visual": { "type": "icon", "icon": "terminal", "title": "Linux: Rust *chính thức*", "caption": "Không còn là thử nghiệm · 12/2025" }
+    },
+    {
+      "id": "s18",
+      "narration": "Áp lực còn đến từ chính phủ. Các cơ quan an ninh mạng Mỹ khuyến nghị nhà sản xuất phần mềm công bố lộ trình chuyển sang ngôn ngữ an toàn bộ nhớ, trước ngày 1 tháng 1 năm 2026.",
+      "visual": { "type": "icon", "icon": "landmark", "title": "Mỹ: lộ trình *an toàn bộ nhớ*", "caption": "Khuyến nghị trước 1/1/2026" }
+    },
+    {
+      "id": "s19",
+      "narration": "Tuy vậy, Rust không phải phép màu. Ngôn ngữ này khá khó học, và trình biên dịch nổi tiếng là khó tính. Hàng tỷ dòng C và C++ cũng không thể viết lại trong một sớm một chiều.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Rust *không phải* phép màu",
+        "items": [
+          { "icon": "graduation-cap", "text": "*Khó học*" },
+          { "icon": "octagon-exclamation-point", "text": "Trình biên dịch *khó tính*" },
+          { "icon": "file-code", "text": "Hàng tỷ dòng *C và C++* cũ" }
+        ],
+        "revealAt": [1, 1, 2]
+      }
+    },
+    {
+      "id": "s20",
+      "narration": "Vì thế, xu hướng chung là: viết mã mới bằng Rust, và thay dần những phần nhạy cảm nhất.",
+      "visual": {
+        "type": "steps",
+        "heading": "Xu hướng *chung*",
+        "steps": ["Viết *mã mới* bằng Rust", "Thay dần phần *nhạy cảm*"],
+        "revealAt": [0, 0]
+      }
+    },
+    {
+      "id": "s21",
+      "narration": "Nhanh như C, an toàn như ngôn ngữ hiện đại. Đó là lý do Rust đang dần trở thành nền móng mới của phần mềm thế giới.",
+      "visual": { "type": "quote", "text": "Nhanh như *C*, an toàn như *ngôn ngữ hiện đại*." }
+    }
+  ]
+}

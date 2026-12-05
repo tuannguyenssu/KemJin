@@ -1,0 +1,916 @@
+{
+  "title": "Rust: Vì sao các ông lớn công nghệ chuyển sang?",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "theme": {
+    "background": [
+      "#FAF9F5",
+      "#F3EEE6"
+    ],
+    "accent": "#D97757",
+    "secondary": "#141413",
+    "text": "#141413",
+    "muted": "#5E5D59",
+    "card": "#FFFFFF",
+    "border": "#E8E6DC",
+    "track": "#E8E6DC",
+    "subtitleBg": "rgba(20,20,19,0.88)",
+    "subtitleText": "#FAF9F5",
+    "onAccent": "#FFFFFF",
+    "good": "#D97757",
+    "bad": "#87867F"
+  },
+  "subtitles": true,
+  "totalFrames": 4139,
+  "scenes": [
+    {
+      "id": "s01",
+      "visual": {
+        "type": "stat",
+        "value": 70,
+        "suffix": "%",
+        "label": "lỗ hổng bảo mật là *lỗi bộ nhớ*",
+        "icon": "shield-exclamation-point"
+      },
+      "from": 0,
+      "durationInFrames": 246,
+      "sentences": [
+        {
+          "text": "Bảy mươi phần trăm.",
+          "audio": "audio/c43d7ea2d4a3.wav",
+          "from": 9,
+          "durationInFrames": 29,
+          "subs": [
+            {
+              "text": "Bảy mươi phần trăm.",
+              "from": 9,
+              "to": 38
+            }
+          ]
+        },
+        {
+          "text": "Đó là tỷ lệ lỗ hổng bảo mật mà Microsoft thống kê được, và chúng đều đến từ cùng một loại lỗi: lỗi quản lý bộ nhớ.",
+          "audio": "audio/55d597795fb8.wav",
+          "from": 45,
+          "durationInFrames": 183,
+          "subs": [
+            {
+              "text": "Đó là tỷ lệ lỗ hổng bảo mật",
+              "from": 45,
+              "to": 90
+            },
+            {
+              "text": "mà Microsoft thống kê được,",
+              "from": 90,
+              "to": 134
+            },
+            {
+              "text": "và chúng đều đến từ cùng một loại lỗi:",
+              "from": 134,
+              "to": 197
+            },
+            {
+              "text": "lỗi quản lý bộ nhớ.",
+              "from": 197,
+              "to": 228
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "visual": {
+        "type": "title",
+        "title": "Vì sao Big Tech *chọn Rust*?",
+        "subtitle": "Ưu điểm và làn sóng chuyển đổi",
+        "icon": "cog"
+      },
+      "from": 246,
+      "durationInFrames": 191,
+      "sentences": [
+        {
+          "text": "Để giải quyết vấn đề này, các ông lớn công nghệ đang cùng đặt cược vào một ngôn ngữ lập trình.",
+          "audio": "audio/a08995a2aa2a.wav",
+          "from": 9,
+          "durationInFrames": 128,
+          "subs": [
+            {
+              "text": "Để giải quyết vấn đề này,",
+              "from": 9,
+              "to": 44
+            },
+            {
+              "text": "các ông lớn công nghệ đang cùng",
+              "from": 44,
+              "to": 87
+            },
+            {
+              "text": "đặt cược vào một ngôn ngữ lập trình.",
+              "from": 87,
+              "to": 137
+            }
+          ]
+        },
+        {
+          "text": "Tên nó là Rust.",
+          "audio": "audio/169cd1260fbc.wav",
+          "from": 144,
+          "durationInFrames": 29,
+          "subs": [
+            {
+              "text": "Tên nó là Rust.",
+              "from": 144,
+              "to": 173
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "visual": {
+        "type": "icon",
+        "icon": "code-xml",
+        "title": "C và C++: *nhanh* nhưng *rủi ro*",
+        "caption": "Lập trình viên tự quản lý bộ nhớ"
+      },
+      "from": 437,
+      "durationInFrames": 263,
+      "sentences": [
+        {
+          "text": "Phần lớn phần mềm nền tảng của thế giới được viết bằng C và C++.",
+          "audio": "audio/c6071cdec041.wav",
+          "from": 9,
+          "durationInFrames": 111,
+          "subs": [
+            {
+              "text": "Phần lớn phần mềm nền tảng của",
+              "from": 9,
+              "to": 62
+            },
+            {
+              "text": "thế giới được viết bằng C và C++.",
+              "from": 62,
+              "to": 120
+            }
+          ]
+        },
+        {
+          "text": "Hai ngôn ngữ này rất nhanh, nhưng giao toàn quyền quản lý bộ nhớ cho lập trình viên.",
+          "audio": "audio/e50726c6a827.wav",
+          "from": 127,
+          "durationInFrames": 118,
+          "subs": [
+            {
+              "text": "Hai ngôn ngữ này rất nhanh,",
+              "from": 127,
+              "to": 166
+            },
+            {
+              "text": "nhưng giao toàn quyền quản",
+              "from": 166,
+              "to": 203
+            },
+            {
+              "text": "lý bộ nhớ cho lập trình viên.",
+              "from": 203,
+              "to": 245
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "visual": {
+        "type": "bullets",
+        "heading": "Lỗi bộ nhớ *thường gặp*",
+        "items": [
+          {
+            "icon": "memory-stick",
+            "text": "Quên *giải phóng* bộ nhớ"
+          },
+          {
+            "icon": "copy-x",
+            "text": "Giải phóng *hai lần*"
+          },
+          {
+            "icon": "arrow-right-to-line",
+            "text": "Đọc *vượt* vùng nhớ"
+          }
+        ],
+        "revealAt": [
+          0,
+          0,
+          0
+        ]
+      },
+      "from": 700,
+      "durationInFrames": 183,
+      "sentences": [
+        {
+          "text": "Chỉ cần quên giải phóng bộ nhớ, giải phóng hai lần, hay đọc vượt ra ngoài vùng nhớ, là tin tặc có thể lợi dụng.",
+          "audio": "audio/e13c6061b765.wav",
+          "from": 9,
+          "durationInFrames": 156,
+          "subs": [
+            {
+              "text": "Chỉ cần quên giải phóng bộ nhớ,",
+              "from": 9,
+              "to": 54
+            },
+            {
+              "text": "giải phóng hai lần,",
+              "from": 54,
+              "to": 81
+            },
+            {
+              "text": "hay đọc vượt ra ngoài vùng nhớ,",
+              "from": 81,
+              "to": 126
+            },
+            {
+              "text": "là tin tặc có thể lợi dụng.",
+              "from": 126,
+              "to": 165
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "visual": {
+        "type": "icon",
+        "icon": "shield-check",
+        "title": "#1 *An toàn bộ nhớ*",
+        "caption": "Mã nguy hiểm bị từ chối khi biên dịch"
+      },
+      "from": 883,
+      "durationInFrames": 297,
+      "sentences": [
+        {
+          "text": "Rust giải quyết đúng vấn đề đó, với bốn ưu điểm.",
+          "audio": "audio/800c90482765.wav",
+          "from": 9,
+          "durationInFrames": 72,
+          "subs": [
+            {
+              "text": "Rust giải quyết đúng vấn đề đó,",
+              "from": 9,
+              "to": 56
+            },
+            {
+              "text": "với bốn ưu điểm.",
+              "from": 56,
+              "to": 81
+            }
+          ]
+        },
+        {
+          "text": "Một: an toàn bộ nhớ.",
+          "audio": "audio/00629ac1d546.wav",
+          "from": 88,
+          "durationInFrames": 36,
+          "subs": [
+            {
+              "text": "Một: an toàn bộ nhớ.",
+              "from": 88,
+              "to": 124
+            }
+          ]
+        },
+        {
+          "text": "Trình biên dịch kiểm tra mọi lần dùng bộ nhớ, và đoạn mã nguy hiểm bị từ chối trước khi kịp chạy.",
+          "audio": "audio/36dd0bd1d909.wav",
+          "from": 132,
+          "durationInFrames": 147,
+          "subs": [
+            {
+              "text": "Trình biên dịch kiểm",
+              "from": 132,
+              "to": 163
+            },
+            {
+              "text": "tra mọi lần dùng bộ nhớ,",
+              "from": 163,
+              "to": 201
+            },
+            {
+              "text": "và đoạn mã nguy hiểm bị từ",
+              "from": 201,
+              "to": 241
+            },
+            {
+              "text": "chối trước khi kịp chạy.",
+              "from": 241,
+              "to": 279
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "visual": {
+        "type": "bullets",
+        "heading": "Thêm *3 ưu điểm*",
+        "items": [
+          {
+            "icon": "zap",
+            "text": "#2 Nhanh ngang *C và C++*"
+          },
+          {
+            "icon": "git-merge",
+            "text": "#3 Đa luồng *an toàn*"
+          },
+          {
+            "icon": "package",
+            "text": "#4 Bộ công cụ *Cargo*"
+          }
+        ]
+      },
+      "from": 1180,
+      "durationInFrames": 402,
+      "sentences": [
+        {
+          "text": "Hai: nhanh ngang C và C++, mà không cần bộ thu gom rác.",
+          "audio": "audio/17136681def2.wav",
+          "from": 9,
+          "durationInFrames": 96,
+          "subs": [
+            {
+              "text": "Hai: nhanh ngang C và C++,",
+              "from": 9,
+              "to": 55
+            },
+            {
+              "text": "mà không cần bộ thu gom rác.",
+              "from": 55,
+              "to": 105
+            }
+          ]
+        },
+        {
+          "text": "Ba: lập trình đa luồng an toàn, lỗi tranh chấp dữ liệu bị chặn ngay khi biên dịch.",
+          "audio": "audio/7e9f632352a6.wav",
+          "from": 113,
+          "durationInFrames": 125,
+          "subs": [
+            {
+              "text": "Ba: lập trình đa luồng an toàn,",
+              "from": 113,
+              "to": 161
+            },
+            {
+              "text": "lỗi tranh chấp dữ liệu bị",
+              "from": 161,
+              "to": 201
+            },
+            {
+              "text": "chặn ngay khi biên dịch.",
+              "from": 201,
+              "to": 238
+            }
+          ]
+        },
+        {
+          "text": "Bốn: bộ công cụ Cargo hiện đại, quản lý thư viện, biên dịch và kiểm thử chỉ bằng vài câu lệnh.",
+          "audio": "audio/7428ac8a8c62.wav",
+          "from": 245,
+          "durationInFrames": 140,
+          "subs": [
+            {
+              "text": "Bốn: bộ công cụ Cargo hiện đại,",
+              "from": 245,
+              "to": 292
+            },
+            {
+              "text": "quản lý thư viện,",
+              "from": 292,
+              "to": 318
+            },
+            {
+              "text": "biên dịch và kiểm thử chỉ bằng vài câu lệnh.",
+              "from": 318,
+              "to": 385
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "visual": {
+        "type": "stat",
+        "value": 72,
+        "suffix": "%",
+        "label": "muốn *tiếp tục dùng* Rust (2025)",
+        "icon": "heart"
+      },
+      "from": 1582,
+      "durationInFrames": 277,
+      "sentences": [
+        {
+          "text": "Có lẽ vì vậy, trong khảo sát Stack Overflow năm 2025, 72% người từng dùng Rust muốn tiếp tục dùng nó, cao nhất trong các ngôn ngữ.",
+          "audio": "audio/fa43a88ecd39.wav",
+          "from": 9,
+          "durationInFrames": 250,
+          "subs": [
+            {
+              "text": "Có lẽ vì vậy,",
+              "from": 9,
+              "to": 35
+            },
+            {
+              "text": "trong khảo sát Stack Overflow năm 2025,",
+              "from": 35,
+              "to": 112
+            },
+            {
+              "text": "72% người từng dùng Rust",
+              "from": 112,
+              "to": 160
+            },
+            {
+              "text": "muốn tiếp tục dùng nó,",
+              "from": 160,
+              "to": 203
+            },
+            {
+              "text": "cao nhất trong các ngôn ngữ.",
+              "from": 203,
+              "to": 259
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "visual": {
+        "type": "title",
+        "title": "Các ông lớn *làm gì*?",
+        "subtitle": "Google · Microsoft · Amazon · Cloudflare · Linux",
+        "icon": "building"
+      },
+      "from": 1859,
+      "durationInFrames": 155,
+      "sentences": [
+        {
+          "text": "Vậy các ông lớn đang làm gì?",
+          "audio": "audio/f07a55c597f8.wav",
+          "from": 9,
+          "durationInFrames": 44,
+          "subs": [
+            {
+              "text": "Vậy các ông lớn đang làm gì?",
+              "from": 9,
+              "to": 53
+            }
+          ]
+        },
+        {
+          "text": "Google ưu tiên viết mã mới của Android bằng Rust.",
+          "audio": "audio/449b13904525.wav",
+          "from": 60,
+          "durationInFrames": 77,
+          "subs": [
+            {
+              "text": "Google ưu tiên viết mã",
+              "from": 60,
+              "to": 95
+            },
+            {
+              "text": "mới của Android bằng Rust.",
+              "from": 95,
+              "to": 137
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "visual": {
+        "type": "stat",
+        "value": 20,
+        "prefix": "<",
+        "suffix": "%",
+        "label": "lỗ hổng Android là *lỗi bộ nhớ*",
+        "icon": "smartphone"
+      },
+      "from": 2014,
+      "durationInFrames": 207,
+      "sentences": [
+        {
+          "text": "Năm 2025, lần đầu tiên, lỗi an toàn bộ nhớ chiếm dưới 20% tổng số lỗ hổng của Android.",
+          "audio": "audio/68ee7f0a320a.wav",
+          "from": 9,
+          "durationInFrames": 180,
+          "subs": [
+            {
+              "text": "Năm 2025, lần đầu tiên,",
+              "from": 9,
+              "to": 58
+            },
+            {
+              "text": "lỗi an toàn bộ nhớ chiếm dưới",
+              "from": 58,
+              "to": 120
+            },
+            {
+              "text": "20% tổng số lỗ hổng của Android.",
+              "from": 120,
+              "to": 189
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "visual": {
+        "type": "bullets",
+        "heading": "Rust trong *Android*",
+        "items": [
+          {
+            "icon": "shield-check",
+            "text": "Lỗi bộ nhớ *ít hơn ~1000 lần*"
+          },
+          {
+            "icon": "eye",
+            "text": "Thời gian duyệt *giảm ~25%*"
+          }
+        ]
+      },
+      "from": 2221,
+      "durationInFrames": 287,
+      "sentences": [
+        {
+          "text": "Theo Google, mật độ lỗ hổng bộ nhớ trong mã Rust thấp hơn khoảng một nghìn lần so với C và C++.",
+          "audio": "audio/c08ac332bf13.wav",
+          "from": 9,
+          "durationInFrames": 164,
+          "subs": [
+            {
+              "text": "Theo Google,",
+              "from": 9,
+              "to": 30
+            },
+            {
+              "text": "mật độ lỗ hổng bộ nhớ trong mã Rust thấp",
+              "from": 30,
+              "to": 101
+            },
+            {
+              "text": "hơn khoảng một nghìn lần so với C và C++.",
+              "from": 101,
+              "to": 173
+            }
+          ]
+        },
+        {
+          "text": "Mã Rust còn tốn ít hơn khoảng 25% thời gian duyệt.",
+          "audio": "audio/5849fb301594.wav",
+          "from": 180,
+          "durationInFrames": 89,
+          "subs": [
+            {
+              "text": "Mã Rust còn tốn ít hơn",
+              "from": 180,
+              "to": 220
+            },
+            {
+              "text": "khoảng 25% thời gian duyệt.",
+              "from": 220,
+              "to": 269
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "visual": {
+        "type": "bullets",
+        "heading": "Big Tech *dùng Rust*",
+        "items": [
+          {
+            "icon": "monitor",
+            "text": "Microsoft: *Windows 11*, Azure"
+          },
+          {
+            "icon": "server",
+            "text": "Amazon: *Firecracker*"
+          },
+          {
+            "icon": "cloud",
+            "text": "Cloudflare: *−70% CPU*"
+          }
+        ]
+      },
+      "from": 2508,
+      "durationInFrames": 402,
+      "sentences": [
+        {
+          "text": "Microsoft đưa Rust vào nhân Windows 11 và nền tảng đám mây Azure.",
+          "audio": "audio/c9051812b45c.wav",
+          "from": 9,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Microsoft đưa Rust vào nhân",
+              "from": 9,
+              "to": 51
+            },
+            {
+              "text": "Windows 11 và nền tảng đám mây Azure.",
+              "from": 51,
+              "to": 108
+            }
+          ]
+        },
+        {
+          "text": "Amazon dùng Rust cho công nghệ máy ảo Firecracker.",
+          "audio": "audio/78e0aa502a5e.wav",
+          "from": 115,
+          "durationInFrames": 82,
+          "subs": [
+            {
+              "text": "Amazon dùng Rust cho công",
+              "from": 115,
+              "to": 157
+            },
+            {
+              "text": "nghệ máy ảo Firecracker.",
+              "from": 157,
+              "to": 197
+            }
+          ]
+        },
+        {
+          "text": "Cloudflare có hệ thống mới viết bằng Rust, dùng ít hơn khoảng 70% CPU và 67% bộ nhớ.",
+          "audio": "audio/ac73c1e620ce.wav",
+          "from": 204,
+          "durationInFrames": 180,
+          "subs": [
+            {
+              "text": "Cloudflare có hệ thống mới viết bằng Rust,",
+              "from": 204,
+              "to": 295
+            },
+            {
+              "text": "dùng ít hơn khoảng 70% CPU và 67% bộ nhớ.",
+              "from": 295,
+              "to": 384
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "visual": {
+        "type": "icon",
+        "icon": "terminal",
+        "title": "Linux: Rust *chính thức*",
+        "caption": "Không còn là thử nghiệm · 12/2025"
+      },
+      "from": 2910,
+      "durationInFrames": 186,
+      "sentences": [
+        {
+          "text": "Còn tháng 12 năm 2025, các nhà phát triển nhân Linux thống nhất: Rust không còn là thử nghiệm.",
+          "audio": "audio/f948c25fe445.wav",
+          "from": 9,
+          "durationInFrames": 159,
+          "subs": [
+            {
+              "text": "Còn tháng 12 năm 2025,",
+              "from": 9,
+              "to": 47
+            },
+            {
+              "text": "các nhà phát triển nhân Linux thống nhất:",
+              "from": 47,
+              "to": 118
+            },
+            {
+              "text": "Rust không còn là thử nghiệm.",
+              "from": 118,
+              "to": 168
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "visual": {
+        "type": "icon",
+        "icon": "landmark",
+        "title": "Mỹ: lộ trình *an toàn bộ nhớ*",
+        "caption": "Khuyến nghị trước 1/1/2026"
+      },
+      "from": 3096,
+      "durationInFrames": 260,
+      "sentences": [
+        {
+          "text": "Ngay cả chính phủ Mỹ cũng khuyến nghị nhà sản xuất phần mềm công bố lộ trình chuyển sang ngôn ngữ an toàn bộ nhớ, trước ngày 1 tháng 1 năm 2026.",
+          "audio": "audio/c8320d8e4822.wav",
+          "from": 9,
+          "durationInFrames": 233,
+          "subs": [
+            {
+              "text": "Ngay cả chính phủ Mỹ cũng khuyến nghị",
+              "from": 9,
+              "to": 70
+            },
+            {
+              "text": "nhà sản xuất phần mềm công bố lộ trình",
+              "from": 70,
+              "to": 133
+            },
+            {
+              "text": "chuyển sang ngôn ngữ an toàn bộ nhớ,",
+              "from": 133,
+              "to": 192
+            },
+            {
+              "text": "trước ngày 1 tháng 1 năm 2026.",
+              "from": 192,
+              "to": 242
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "visual": {
+        "type": "steps",
+        "heading": "Không phải *phép màu*",
+        "steps": [
+          "*Khó học*, mã cũ khổng lồ",
+          "Viết *mã mới* bằng Rust",
+          "Thay dần phần *nhạy cảm*"
+        ],
+        "revealAt": [
+          0,
+          1,
+          1
+        ]
+      },
+      "from": 3356,
+      "durationInFrames": 316,
+      "sentences": [
+        {
+          "text": "Tuy vậy, Rust khá khó học, và hàng tỷ dòng C và C++ không thể viết lại trong một sớm một chiều.",
+          "audio": "audio/5ee50236b51c.wav",
+          "from": 9,
+          "durationInFrames": 156,
+          "subs": [
+            {
+              "text": "Tuy vậy, Rust khá khó học,",
+              "from": 9,
+              "to": 53
+            },
+            {
+              "text": "và hàng tỷ dòng C và C++ không thể",
+              "from": 53,
+              "to": 110
+            },
+            {
+              "text": "viết lại trong một sớm một chiều.",
+              "from": 110,
+              "to": 165
+            }
+          ]
+        },
+        {
+          "text": "Vì thế, xu hướng chung là: viết mã mới bằng Rust, và thay dần những phần nhạy cảm nhất.",
+          "audio": "audio/963e15e98af9.wav",
+          "from": 173,
+          "durationInFrames": 125,
+          "subs": [
+            {
+              "text": "Vì thế, xu hướng chung là:",
+              "from": 173,
+              "to": 211
+            },
+            {
+              "text": "viết mã mới bằng Rust,",
+              "from": 211,
+              "to": 244
+            },
+            {
+              "text": "và thay dần những phần nhạy cảm nhất.",
+              "from": 244,
+              "to": 298
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "visual": {
+        "type": "quote",
+        "text": "Nhanh như *C*, an toàn như *ngôn ngữ hiện đại*."
+      },
+      "from": 3672,
+      "durationInFrames": 203,
+      "sentences": [
+        {
+          "text": "Nhanh như C, an toàn như ngôn ngữ hiện đại.",
+          "audio": "audio/a9bb8c9a9d3e.wav",
+          "from": 9,
+          "durationInFrames": 70,
+          "subs": [
+            {
+              "text": "Nhanh như C, an toàn như ngôn ngữ hiện đại.",
+              "from": 9,
+              "to": 79
+            }
+          ]
+        },
+        {
+          "text": "Đó là lý do Rust đang dần trở thành nền móng mới của phần mềm thế giới.",
+          "audio": "audio/7db2b3ecc196.wav",
+          "from": 86,
+          "durationInFrames": 99,
+          "subs": [
+            {
+              "text": "Đó là lý do Rust đang dần trở thành",
+              "from": 86,
+              "to": 136
+            },
+            {
+              "text": "nền móng mới của phần mềm thế giới.",
+              "from": 136,
+              "to": 185
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "KemJin News",
+    "tagline": "Tin tức ngắn gọn, dễ hiểu",
+    "outro": {
+      "from": 3875,
+      "durationInFrames": 264,
+      "title": "Cảm ơn bạn đã xem hết video!",
+      "subtitle": "Đăng ký để không bỏ lỡ các tin tức mới nhất",
+      "sentences": [
+        {
+          "text": "Cảm ơn bạn đã xem hết video.",
+          "audio": "audio/529dabe56e57.wav",
+          "from": 18,
+          "durationInFrames": 53,
+          "subs": [
+            {
+              "text": "Cảm ơn bạn đã xem hết video.",
+              "from": 18,
+              "to": 71
+            }
+          ]
+        },
+        {
+          "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh để không bỏ lỡ những video hữu ích nhé!",
+          "audio": "audio/d78aa3b47b5c.wav",
+          "from": 78,
+          "durationInFrames": 149,
+          "subs": [
+            {
+              "text": "Đừng quên bấm thích, bình luận,",
+              "from": 78,
+              "to": 128
+            },
+            {
+              "text": "chia sẻ và đăng ký kênh để không",
+              "from": 128,
+              "to": 179
+            },
+            {
+              "text": "bỏ lỡ những video hữu ích nhé!",
+              "from": 179,
+              "to": 227
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "audio": {
+    "music": true,
+    "musicVolume": 0.1,
+    "musicDuck": 0.45,
+    "sfx": true,
+    "sfxVolume": 1
+  }
+}

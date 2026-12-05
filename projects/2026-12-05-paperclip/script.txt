@@ -1,0 +1,40 @@
+Bạn đang dùng nhiều trợ lý AI cùng lúc, và bắt đầu thấy rối? Một dự án mã nguồn mở muốn biến chúng thành cả một công ty. Tên nó là Paperclip.
+
+Paperclip là ứng dụng giúp bạn quản lý cả một đội nhân viên AI.
+Nhóm phát triển ví von: nếu mỗi agent AI là một nhân viên, thì Paperclip chính là công ty.
+
+Vậy nó giải quyết vấn đề gì?
+Khi chạy nhiều agent AI, bạn dễ mất dấu việc nào đang làm, chi phí tăng vọt, và phải canh chừng từng agent.
+Những việc định kỳ cũng phải tự tay nhắc lại mỗi lần.
+Paperclip gom tất cả về một chỗ.
+
+Có bốn ý tưởng chính.
+Một: sơ đồ tổ chức. Bạn chọn agent mình thích, như Claude Code, Codex hay Cursor, rồi xếp chúng vào sơ đồ như một công ty thật.
+Hai: mục tiêu. Mỗi nhiệm vụ đều gắn với mục tiêu chung của tổ chức.
+Ba: nhịp tim. Agent tự thức dậy khi được giao việc, có tin nhắn mới, hoặc đến giờ hẹn.
+Bốn: ngân sách. Bạn đặt hạn mức chi phí cho từng agent, chạm giới hạn là agent tự dừng.
+Ngoài ra còn có các bước duyệt, để con người kiểm tra trước những việc quan trọng.
+
+Hãy hình dung một ví dụ.
+Bạn đặt mục tiêu: ra mắt một sản phẩm mới.
+Một agent nghiên cứu thị trường, một agent viết mã, một agent soạn nội dung quảng bá.
+Mỗi agent tự nhận việc, làm việc, và báo cáo trong luồng nhiệm vụ của mình.
+Mọi hoạt động đều được ghi lại, nên bạn luôn biết ai đã làm gì.
+Việc quan trọng sẽ chờ bạn duyệt, còn chi phí luôn nằm trong ngân sách.
+
+Paperclip còn kết nối được với GitHub, Notion và nhiều công cụ khác.
+Các agent cũng có thể chạy trong môi trường tách biệt trên đám mây, thay vì trên máy của bạn.
+Bạn có thể lên lịch cho các công việc lặp lại, và dùng những đội agent dựng sẵn để bắt đầu nhanh hơn.
+Chỉ một lần cài đặt, bạn có thể chạy nhiều tổ chức cùng lúc.
+Ứng dụng còn dùng tốt trên điện thoại, để bạn theo dõi đội AI của mình mọi lúc.
+Và Paperclip không chỉ dành cho lập trình. Nó còn dùng được cho nghiên cứu, vận hành hay sản xuất nội dung.
+
+Cài đặt chỉ cần một câu lệnh. Ứng dụng chạy ngay trên máy của bạn, với cơ sở dữ liệu đi kèm sẵn.
+Dự án dùng giấy phép MIT, và tính đến đầu tháng 12 năm 2026, đã có gần 120 nghìn sao trên GitHub.
+Nhóm phát triển cho biết đã hợp nhất hơn 2.700 lượt đóng góp mã.
+
+Tuy vậy, Paperclip không tự cài các agent AI, bạn vẫn phải tự chuẩn bị chúng.
+Một số tính năng như trò chuyện với agent hay bộ nhớ vẫn đang được phát triển.
+Và tính năng gửi dữ liệu sử dụng được bật sẵn, bạn nên tắt nếu cần riêng tư.
+
+Paperclip không làm việc thay bạn. Nó giúp bạn quản lý những AI đang làm việc thay bạn.

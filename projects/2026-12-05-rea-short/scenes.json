@@ -1,0 +1,127 @@
+{
+  "title": "REA: Cho AI dịch ngược mọi phần mềm",
+  "thumbnail": { "title": "REA: Cho AI *dịch ngược* mọi thứ", "icon": "search-code", "tag": "Thư Viện AI" },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Bạn thấy một tính năng hay trong ứng dụng của người khác, nhưng không có mã nguồn để xem nó được làm thế nào.",
+      "visual": { "type": "icon", "icon": "scan-search", "title": "Tính năng hay, *không có mã nguồn*?", "caption": "Làm sao biết nó hoạt động thế nào?" }
+    },
+    {
+      "id": "s02",
+      "narration": "Đó là lúc cần đến REA, viết tắt của Reverse Engineer Anything, nghĩa là dịch ngược mọi thứ.",
+      "visual": { "type": "title", "title": "REA: *Dịch ngược* mọi thứ", "subtitle": "Reverse Engineer Anything", "icon": "search-code" }
+    },
+    {
+      "id": "s03",
+      "narration": "REA là dự án mã nguồn mở, miễn phí, theo giấy phép MIT.",
+      "visual": { "type": "icon", "icon": "code-xml", "title": "*Mã nguồn mở*, miễn phí", "caption": "Giấy phép MIT" }
+    },
+    {
+      "id": "s04",
+      "narration": "Nó kết nối trợ lý lập trình AI như Claude Code, Codex hay Cursor với các công cụ dịch ngược chuyên nghiệp.",
+      "visual": {
+        "type": "logos",
+        "heading": "Nối *trợ lý AI* với công cụ dịch ngược",
+        "items": [{ "icon": "brand:claudecode" }, { "icon": "brand:codex" }, { "icon": "brand:cursor" }]
+      }
+    },
+    {
+      "id": "s05",
+      "narration": "Bạn chỉ cần đặt câu hỏi. REA mở ứng dụng ra, tìm đoạn mã đứng sau tính năng, rồi đưa bằng chứng cho AI đọc.",
+      "visual": {
+        "type": "steps",
+        "heading": "REA *hoạt động* thế nào?",
+        "steps": ["Bạn *đặt câu hỏi*", "REA *mở ứng dụng*", "Tìm *đoạn mã* phía sau", "AI đọc *bằng chứng*"],
+        "revealAt": [0, 1, 1, 1]
+      }
+    },
+    {
+      "id": "s06",
+      "narration": "REA có bốn ưu điểm chính. Một: một bộ công cụ cho rất nhiều loại phần mềm, từ ứng dụng máy tính, ứng dụng web, đến ứng dụng Android và firmware.",
+      "visual": { "type": "icon", "icon": "layers", "title": "#1 *Một bộ công cụ*, nhiều loại phần mềm", "caption": "Máy tính · Web · Android · Firmware" }
+    },
+    {
+      "id": "s07",
+      "narration": "Hai: mỗi kết luận đều kèm bằng chứng, ghi rõ phát hiện đến từ đâu và điều gì chưa kiểm chứng được. Ba: việc phân tích chạy ngay trên máy của bạn. Bốn: cài đặt bằng một câu lệnh, và hỗ trợ hơn chục trợ lý AI khác nhau.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Thêm *3 ưu điểm*",
+        "items": [
+          { "icon": "file-check", "text": "#2 Kết luận *kèm bằng chứng*" },
+          { "icon": "laptop", "text": "#3 Chạy *trên máy bạn*" },
+          { "icon": "terminal", "text": "#4 *Một lệnh* cài, hơn chục trợ lý AI" }
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "narration": "Vậy tại sao nên dùng REA? Trước đây, dịch ngược cần chuyên gia ngồi hàng giờ với Ghidra hay IDA, đọc từng dòng mã máy.",
+      "visual": { "type": "icon", "icon": "hourglass", "title": "Trước đây: *hàng giờ* đọc mã máy", "caption": "Chuyên gia ngồi với Ghidra hay IDA" }
+    },
+    {
+      "id": "s09",
+      "narration": "Các công cụ kết nối AI khác thường chỉ nối với một phần mềm duy nhất. REA gom tất cả về một mối.",
+      "visual": {
+        "type": "compare",
+        "heading": "Vì sao *chọn REA*?",
+        "left": { "title": "Công cụ khác", "icon": "unplug", "items": ["Chỉ nối *một phần mềm*"] },
+        "right": { "title": "REA", "icon": "layers", "items": ["Gom *tất cả* về một mối"] }
+      }
+    },
+    {
+      "id": "s10",
+      "narration": "AI tự điều tra, tự hỏi thêm, rồi viết lại tính năng cho dự án của bạn.",
+      "visual": {
+        "type": "steps",
+        "heading": "AI *tự làm* từ đầu đến cuối",
+        "steps": ["Tự *điều tra*", "Tự *hỏi thêm*", "*Viết lại* tính năng"]
+      }
+    },
+    {
+      "id": "s11",
+      "narration": "Ví dụ, nó tìm ra quy tắc tăng tốc của trò chơi khủng long trên trình duyệt: tốc độ bắt đầu từ 6 và tăng dần đến 13.",
+      "visual": {
+        "type": "chart",
+        "heading": "Game khủng long: *quy tắc tốc độ*",
+        "bars": [
+          { "label": "Ban đầu", "value": 6 },
+          { "label": "Tối đa", "value": 13 }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "narration": "Chỉ trong một tháng, gói REA trên npm có hơn 1,4 triệu lượt tải.",
+      "visual": { "type": "stat", "value": 1.4, "decimals": 1, "prefix": "> ", "suffix": " triệu", "label": "lượt tải npm *trong một tháng*", "icon": "download" }
+    },
+    {
+      "id": "s13",
+      "narration": "Vậy khi nào nên dùng REA? Khi bạn muốn hiểu một tính năng, để làm phiên bản của riêng mình. Khi phân tích mã độc, nghiên cứu lỗ hổng, hoặc giải đề thi bảo mật CTF. Khi gỡ lỗi phần mềm do chính bạn sở hữu, hoặc khôi phục phần mềm cũ đã mất mã nguồn.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Khi nào *nên dùng*?",
+        "items": [
+          { "icon": "puzzle", "text": "Hiểu tính năng, *làm bản riêng*" },
+          { "icon": "bug", "text": "Mã độc, lỗ hổng, *CTF*" },
+          { "icon": "archive", "text": "Gỡ lỗi, *khôi phục* phần mềm cũ" }
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "narration": "Nhưng hãy nhớ, REA không khôi phục được mã nguồn gốc, và kết quả của AI vẫn có thể sai. Và chỉ dùng REA với phần mềm bạn có quyền phân tích, không dùng để bẻ khóa bản quyền hay sao chép mã của người khác.",
+      "visual": {
+        "type": "compare",
+        "heading": "*Lưu ý* khi dùng",
+        "left": { "title": "Giới hạn", "icon": "triangle-exclamation-point", "items": ["Không ra *mã nguồn gốc*", "AI *vẫn có thể sai*"] },
+        "right": { "title": "Dùng đúng", "icon": "shield-check", "items": ["Có *quyền phân tích*", "Không *bẻ khóa*, sao chép"] }
+      }
+    },
+    {
+      "id": "s15",
+      "narration": "Thấy một tính năng hay, hiểu nó đến tận mã máy. Đó là điều REA mang lại cho lập trình viên.",
+      "visual": { "type": "quote", "text": "Thấy tính năng hay, *hiểu đến tận mã máy*.", "author": "REA – Reverse Engineer Anything" }
+    }
+  ]
+}

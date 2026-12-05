@@ -1,0 +1,168 @@
+{
+  "title": "Phía sau mục tiêu tăng trưởng hai con số",
+  "thumbnail": { "title": "Phía sau *tăng trưởng 10%*", "icon": "trending-up", "tag": "Kinh Tế" },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Mười phần trăm. Đó là mức tăng trưởng mà kinh tế Việt Nam đang nhắm tới trong năm 2026, năm đầu tiên của chặng đường phấn đấu tăng trưởng hai con số.",
+      "visual": { "type": "stat", "value": 10, "suffix": "%", "label": "mục tiêu tăng trưởng *năm 2026*", "icon": "trending-up" }
+    },
+    {
+      "id": "s02",
+      "narration": "Con số rất ấn tượng. Nhưng phía sau nó là một câu chuyện phức tạp hơn nhiều.",
+      "visual": { "type": "title", "title": "Phía sau *hai con số*", "subtitle": "Bốn câu hỏi về tăng trưởng 2026", "icon": "search" }
+    },
+    {
+      "id": "s03",
+      "narration": "Hãy bắt đầu từ bảng tỷ số. Chín tháng đầu năm, GDP tăng 9,01%, và quý sau luôn cao hơn quý trước. Để cả năm chạm mốc 10%, riêng quý bốn phải tăng khoảng 12,5%.",
+      "visual": {
+        "type": "chart",
+        "heading": "Tăng trưởng GDP *2026*",
+        "unit": "%",
+        "bars": [
+          { "label": "Quý 1", "value": 8.15 },
+          { "label": "Quý 2", "value": 8.81 },
+          { "label": "Quý 3", "value": 9.95 },
+          { "label": "Quý 4 (cần)", "value": 12.5 }
+        ],
+        "revealAt": [1, 1, 1, 2]
+      }
+    },
+    {
+      "id": "s04",
+      "narration": "Tại phiên họp Chính phủ ngày 2 tháng 12, Thủ tướng Lê Minh Hưng đánh giá khả năng đạt mục tiêu là hiện hữu.",
+      "visual": { "type": "quote", "text": "Khả năng đạt mục tiêu là *hiện hữu*", "author": "Thủ tướng Lê Minh Hưng, 2/12/2026" }
+    },
+    {
+      "id": "s05",
+      "narration": "Câu hỏi đầu tiên: ai đang kéo tăng trưởng? Câu trả lời là công nghiệp. Trong chín tháng, công nghiệp và xây dựng đóng góp gần một nửa mức tăng chung.",
+      "visual": { "type": "icon", "icon": "factory", "title": "Ai kéo tăng trưởng? *Công nghiệp*", "caption": "Đóng góp *gần một nửa* mức tăng (9 tháng)" }
+    },
+    {
+      "id": "s06",
+      "narration": "Hết tháng 11, xuất khẩu hàng hóa đạt gần 565 tỉ USD, tăng 31%.",
+      "visual": { "type": "stat", "value": 565, "prefix": "~", "suffix": " tỉ USD", "label": "xuất khẩu 11 tháng, tăng *31%*", "icon": "ship" }
+    },
+    {
+      "id": "s07",
+      "narration": "Nhưng khoảng 94% phần xuất khẩu tăng thêm đến từ khu vực có vốn đầu tư nước ngoài, hay FDI.",
+      "visual": { "type": "stat", "value": 94, "suffix": "%", "label": "xuất khẩu tăng thêm đến từ *FDI*", "icon": "globe" }
+    },
+    {
+      "id": "s08",
+      "narration": "Khu vực FDI xuất siêu gần 35 tỉ USD. Ngược lại, khu vực trong nước nhập siêu gần 43 tỉ USD.",
+      "visual": {
+        "type": "compare",
+        "heading": "Cán cân thương mại *11 tháng*",
+        "left": { "title": "Khu vực FDI", "icon": "globe", "tone": "good", "items": ["Xuất siêu *~35 tỉ USD*"] },
+        "right": { "title": "Trong nước", "icon": "house", "tone": "bad", "items": ["Nhập siêu *~43 tỉ USD*"] }
+      }
+    },
+    {
+      "id": "s09",
+      "narration": "Ngành điện tử cho thấy rõ nghịch lý này. Xuất khẩu điện tử tăng gần 84%, nhưng cứ 100 USD xuất đi, cả nước lại nhập về khoảng 136 USD.",
+      "visual": {
+        "type": "chart",
+        "heading": "Điện tử: *nghịch lý* xuất – nhập",
+        "unit": "USD",
+        "bars": [
+          { "label": "Xuất đi", "value": 100 },
+          { "label": "Nhập về", "value": 136 }
+        ],
+        "revealAt": [1, 1]
+      }
+    },
+    {
+      "id": "s10",
+      "narration": "Tỷ lệ nội địa hóa ở một số ngành công nghiệp chủ lực mới khoảng 40%. Theo Ủy ban Kinh tế và Tài chính của Quốc hội, giá trị gia tăng giữ lại trong nước vẫn chưa tương xứng.",
+      "visual": { "type": "stat", "value": 40, "suffix": "%", "label": "tỷ lệ *nội địa hóa*", "icon": "puzzle", "items": ["Giá trị giữ lại *chưa tương xứng*"] }
+    },
+    {
+      "id": "s11",
+      "narration": "Câu hỏi thứ hai: tiền ở đâu ra? Để năm 2027 tiếp tục tăng từ 10%, cần khoảng 6,4 triệu tỉ đồng vốn đầu tư, và hơn một nửa phải đến từ tư nhân trong nước.",
+      "visual": { "type": "stat", "value": 6.4, "decimals": 1, "suffix": " triệu tỉ", "label": "đồng vốn đầu tư cần cho *2027*", "icon": "coins", "items": ["*~56%* từ tư nhân trong nước"] }
+    },
+    {
+      "id": "s12",
+      "narration": "Thế nhưng chín tháng qua, vốn đầu tư ngoài nhà nước chỉ tăng 14%, chậm nhất trong ba khu vực.",
+      "visual": {
+        "type": "chart",
+        "heading": "Tăng vốn đầu tư *9 tháng*",
+        "unit": "%",
+        "bars": [
+          { "label": "Nhà nước", "value": 17.3 },
+          { "label": "FDI", "value": 14.5 },
+          { "label": "Ngoài nhà nước", "value": 14 }
+        ],
+        "revealAt": [0, 0, 0]
+      }
+    },
+    {
+      "id": "s13",
+      "narration": "Vay vốn cũng khó hơn. Lãi suất cho vay mới bình quân đã lên khoảng 9,12% một năm.",
+      "visual": { "type": "icon", "icon": "landmark", "title": "Vay vốn *khó hơn*", "caption": "Lãi suất vay mới *~9,12%*/năm" }
+    },
+    {
+      "id": "s14",
+      "narration": "Chỉ khoảng 8,8% doanh nghiệp nhỏ và vừa vay được vốn, trong khi tỷ lệ này ở doanh nghiệp lớn là 47,1%.",
+      "visual": {
+        "type": "compare",
+        "heading": "Tỷ lệ *vay được vốn* năm 2026",
+        "left": { "title": "DN nhỏ và vừa", "icon": "store", "items": ["Chỉ *8,8%*"] },
+        "right": { "title": "DN lớn", "icon": "building", "items": ["*47,1%*"] }
+      }
+    },
+    {
+      "id": "s15",
+      "narration": "Câu hỏi thứ ba: tăng trưởng đã chạm tới đời sống chưa? Thu nhập bình quân chín tháng đạt 9,1 triệu đồng một tháng, tăng 9,1%, vẫn nhanh hơn mức tăng giá. Nhưng 61,5% lao động vẫn làm việc phi chính thức, và hơn một phần ba hộ gia đình cho biết bị ảnh hưởng vì giá tăng cao.",
+      "visual": {
+        "type": "compare",
+        "heading": "Tăng trưởng *chạm tới* đời sống?",
+        "left": { "title": "Tín hiệu tốt", "icon": "wallet", "tone": "good", "items": ["Thu nhập *9,1 triệu*/tháng", "Tăng *9,1%*, nhanh hơn giá"] },
+        "right": { "title": "Còn nhiều lo", "icon": "users", "tone": "bad", "items": ["*61,5%* lao động phi chính thức", "*36,1%* hộ bị ảnh hưởng vì giá"] }
+      }
+    },
+    {
+      "id": "s16",
+      "narration": "Với doanh nghiệp, 11 tháng qua có gần 195 nghìn doanh nghiệp rút lui, nhiều hơn số thành lập mới hơn 22 nghìn.",
+      "visual": {
+        "type": "chart",
+        "heading": "Doanh nghiệp *11 tháng*",
+        "unit": "nghìn",
+        "bars": [
+          { "label": "Rút lui", "value": 195 },
+          { "label": "Thành lập mới", "value": 172.7 }
+        ],
+        "revealAt": [0, 0]
+      }
+    },
+    {
+      "id": "s17",
+      "narration": "Câu hỏi cuối cùng: các địa phương đang ở đâu? 20 trên 34 tỉnh thành ước tăng trưởng từ 10% trở lên, dẫn đầu là Quảng Ninh và Bắc Ninh.",
+      "visual": { "type": "stat", "value": 20, "suffix": "/34", "label": "tỉnh thành tăng *từ 10%*", "icon": "map-pin", "items": ["Quảng Ninh *13,19%*", "Bắc Ninh *12,67%*"] }
+    },
+    {
+      "id": "s18",
+      "narration": "Nhưng chỉ 15 địa phương đạt hoặc vượt mục tiêu được giao. Trong bốn địa phương lớn nhất, chiếm gần một nửa quy mô kinh tế cả nước, chỉ có Đồng Nai vượt mục tiêu. Hà Nội ước tăng 10,26%, vẫn thấp hơn mục tiêu 11%.",
+      "visual": {
+        "type": "bullets",
+        "heading": "Mục tiêu *chưa dễ*",
+        "items": [
+          { "icon": "target", "text": "Chỉ *15/34* đạt mục tiêu" },
+          { "icon": "building", "text": "Top 4: chỉ *Đồng Nai* vượt" },
+          { "icon": "landmark", "text": "Hà Nội *10,26%* / mục tiêu 11%" }
+        ]
+      }
+    },
+    {
+      "id": "s19",
+      "narration": "Năm 2027 được Quốc hội xác định là năm tăng tốc và bứt phá, với mục tiêu tăng trưởng từ 10% trở lên. Theo Ủy ban Kinh tế và Tài chính, vấn đề không chỉ là quy mô, mà chủ yếu nằm ở chất lượng, khả năng lan tỏa và tính tự chủ.",
+      "visual": { "type": "icon", "icon": "rocket", "title": "2027: *tăng tốc, bứt phá*", "caption": "*Chất lượng* · Lan tỏa · Tự chủ" }
+    },
+    {
+      "id": "s20",
+      "narration": "Hai con số là đích đến. Nhưng thước đo thật sự là năng suất, sức mạnh của doanh nghiệp trong nước, và thu nhập của người dân.",
+      "visual": { "type": "quote", "text": "Hai con số là *đích đến*. Thước đo là *năng suất*, doanh nghiệp Việt và *thu nhập*." }
+    }
+  ]
+}
