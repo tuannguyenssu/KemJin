@@ -1,7 +1,11 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneShell } from '../components/SceneShell';
+<<<<<<< HEAD
 import { alpha, AnimatedText, enter, float, Icon, pop, useLayout, useTheme } from '../lib';
+=======
+import { alpha, AnimatedText, enter, Icon, pop, useLayout, useTheme } from '../lib';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import type { SceneProps } from './types';
 
 /** Một khái niệm: icon lớn bên trái, tiêu đề + chú thích bên phải (khung dọc: icon trên, chữ dưới, căn giữa). */
@@ -17,7 +21,11 @@ export const IconScene: React.FC<SceneProps<'icon'>> = ({ visual, scene }) => {
   return (
     <SceneShell duration={scene.durationInFrames}>
       <div style={{ display: 'flex', flexDirection: vertical ? 'column' : 'row', alignItems: 'center', gap: vertical ? 56 : 110, textAlign: vertical ? 'center' : 'left' }}>
+<<<<<<< HEAD
         <div style={{ position: 'relative', width: size, height: size, flexShrink: 0, transform: `translateY(${float(frame, 10)}px) scale(${p})` }}>
+=======
+        <div style={{ position: 'relative', width: size, height: size, flexShrink: 0, transform: `scale(${p})` }}>
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
           <svg width={size} height={size} style={{ position: 'absolute', inset: 0, transform: `rotate(${frame * 0.6}deg)` }}>
             <circle cx={size / 2} cy={size / 2} r={size / 2 - 6} fill="none" stroke={theme.accent} strokeWidth={4} strokeDasharray="18 22" opacity={0.7} />
           </svg>

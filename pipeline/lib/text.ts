@@ -29,6 +29,7 @@ export function chunkSubtitle(sentence: string, maxChars: number): string[] {
   return chunks.flatMap((c) => splitByWords(c, maxChars));
 }
 
+<<<<<<< HEAD
 /** Mốc thời gian SRT: giây → "hh:mm:ss,mmm". */
 export function srtTime(sec: number) {
   const ms = Math.round(sec * 1000);
@@ -44,6 +45,8 @@ export function toSrt(cues: { text: string; from: number; to: number }[], fps: n
   return cues.map((c, i) => `${i + 1}\n${srtTime(c.from / fps)} --> ${srtTime(c.to / fps)}\n${c.text}\n`).join('\n');
 }
 
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 function splitByWords(text: string, maxChars: number): string[] {
   if (text.length <= maxChars) return [text];
   const words = text.split(' ');

@@ -57,10 +57,18 @@ export const Subtitles: React.FC<{ scenes: TimelineScene[] }> = ({ scenes }) => 
     >
       <div
         style={{
+<<<<<<< HEAD
           // Chỉ có chữ, không khung nền (người dùng chọn) → màu chữ theo nền khung hình (theme.text)
           maxWidth: vertical ? 860 : 1560,
           padding: vertical ? '12px 26px' : '14px 34px',
           color: theme.text,
+=======
+          maxWidth: vertical ? 860 : 1560,
+          padding: vertical ? '12px 26px' : '14px 34px',
+          borderRadius: vertical ? 14 : 16,
+          background: theme.subtitleBg,
+          color: theme.subtitleText,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
           fontSize: vertical ? 40 : 46,
           fontWeight: 600,
           lineHeight: 1.35,
@@ -78,7 +86,11 @@ export const Subtitles: React.FC<{ scenes: TimelineScene[] }> = ({ scenes }) => 
             <span
               key={i}
               style={{
+<<<<<<< HEAD
                 backgroundImage: `linear-gradient(90deg, ${theme.accent} ${fill}%, ${theme.text} ${fill}%)`,
+=======
+                backgroundImage: `linear-gradient(90deg, ${theme.accent} ${fill}%, ${theme.subtitleText} ${fill}%)`,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                 WebkitBackgroundClip: 'text',
                 backgroundClip: 'text',
                 color: 'transparent',

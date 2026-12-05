@@ -22,7 +22,11 @@
     "bad": "#87867F"
   },
   "subtitles": true,
+<<<<<<< HEAD
   "totalFrames": 4139,
+=======
+  "totalFrames": 4148,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   "scenes": [
     {
       "id": "s01",
@@ -863,7 +867,11 @@
     "tagline": "Tin tức ngắn gọn, dễ hiểu",
     "outro": {
       "from": 3875,
+<<<<<<< HEAD
       "durationInFrames": 264,
+=======
+      "durationInFrames": 273,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
       "title": "Cảm ơn bạn đã xem hết video!",
       "subtitle": "Đăng ký để không bỏ lỡ các tin tức mới nhất",
       "sentences": [
@@ -881,14 +889,22 @@
           ]
         },
         {
+<<<<<<< HEAD
           "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh để không bỏ lỡ những video hữu ích nhé!",
           "audio": "audio/d78aa3b47b5c.wav",
           "from": 78,
           "durationInFrames": 149,
+=======
+          "text": "Đừng quên bấm thích, bình luận, chia sẻ và đăng ký kênh KemJin News để không bỏ lỡ tin tức mới nhất nhé!",
+          "audio": "audio/9c8d6d7e94ed.wav",
+          "from": 78,
+          "durationInFrames": 159,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
           "subs": [
             {
               "text": "Đừng quên bấm thích, bình luận,",
               "from": 78,
+<<<<<<< HEAD
               "to": 128
             },
             {
@@ -900,11 +916,20 @@
               "text": "bỏ lỡ những video hữu ích nhé!",
               "from": 179,
               "to": 227
+=======
+              "to": 126
+            },
+            {
+              "text": "chia sẻ và đăng ký kênh KemJin News để không bỏ lỡ tin tức mới nhất nhé!",
+              "from": 126,
+              "to": 237
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
             }
           ]
         }
       ]
     }
+<<<<<<< HEAD
   },
   "audio": {
     "music": true,
@@ -912,5 +937,7 @@
     "musicDuck": 0.45,
     "sfx": true,
     "sfxVolume": 1
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   }
 }

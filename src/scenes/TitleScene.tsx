@@ -1,7 +1,11 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneShell } from '../components/SceneShell';
+<<<<<<< HEAD
 import { alpha, AnimatedText, enter, float, Icon, pop, useLayout, useTheme } from '../lib';
+=======
+import { alpha, AnimatedText, enter, Icon, pop, useLayout, useTheme } from '../lib';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import type { SceneProps } from './types';
 
 export const TitleScene: React.FC<SceneProps<'title'>> = ({ visual, scene }) => {
@@ -29,7 +33,11 @@ export const TitleScene: React.FC<SceneProps<'title'>> = ({ visual, scene }) => 
               background: alpha(theme.accent, 0.14),
               border: `4px solid ${theme.accent}`,
               boxShadow: `0 0 80px ${alpha(theme.accent, glow)}`,
+<<<<<<< HEAD
               transform: `translateY(${float(frame, 7)}px) scale(${iconP})`,
+=======
+              transform: `scale(${iconP})`,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
               marginBottom: 56,
             }}
           >

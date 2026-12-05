@@ -1,6 +1,10 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+<<<<<<< HEAD
 import type { Theme, TimelineAudio } from '../../src/types';
+=======
+import type { Theme } from '../../src/types';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 
 export const ROOT = resolve(import.meta.dirname, '..', '..');
 export const PROJECTS_DIR = join(ROOT, 'projects');
@@ -19,12 +23,19 @@ export type Config = {
   themes: Record<string, Theme>;
   subtitles: { enabled: boolean; maxCharsPerChunk: number };
   abbreviations: Record<string, string>;
+<<<<<<< HEAD
   /** Nhạc nền & hiệu ứng âm thanh chung cho mọi video */
   audio?: TimelineAudio;
   brand?: {
     name: string;
     tagline?: string;
     /** Nhãn mặc định góc trên thumbnail, vd "Tin AI" */
+=======
+  brand?: {
+    name: string;
+    tagline?: string;
+    /** Nhãn mặc định góc trên thumbnail, vd "TIN AI" */
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     thumbnailTag?: string;
     intro?: { enabled: boolean; seconds: number };
     outro?: { enabled: boolean; minSeconds: number; title: string; subtitle?: string; narration?: string };

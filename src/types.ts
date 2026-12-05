@@ -25,6 +25,7 @@ export type Visual =
       right: CompareSide;
     }
   | { type: 'quote'; text: string; author?: string }
+<<<<<<< HEAD
   | { type: 'chart'; heading?: string; unit?: string; bars: { label: string; value: number }[]; revealAt?: number[] }
   /** Lưới 1–6 logo thương hiệu ("brand:<tên>", hoặc icon Lucide), `label` mặc định là tên trong brands.json */
   | { type: 'logos'; heading?: string; items: { icon: string; label?: string }[]; revealAt?: number[] }
@@ -48,6 +49,9 @@ export type BrandIcon = {
   /** Phần thân SVG (chỉ thẻ path), tô bằng màu theme khi dựng */
   body: string;
 };
+=======
+  | { type: 'chart'; heading?: string; unit?: string; bars: { label: string; value: number }[]; revealAt?: number[] };
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 
 export type CompareSide = { title: string; icon?: string; items?: string[]; tone?: Tone };
 
@@ -57,8 +61,11 @@ export type SceneInput = {
   /** Lời đọc của cảnh. Có thể gồm nhiều câu. */
   narration: string;
   visual: Visual;
+<<<<<<< HEAD
   /** Kiểu chuyển vào cảnh, mặc định "auto" */
   transition?: Transition;
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 };
 
 /** Nội dung ảnh thumbnail YouTube (tùy chọn; thiếu thì lấy từ cảnh `title` đầu tiên). */
@@ -114,7 +121,10 @@ export type TimelineSentence = {
 export type TimelineScene = {
   id: string;
   visual: Visual;
+<<<<<<< HEAD
   transition?: Transition;
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   from: number;
   durationInFrames: number;
   sentences: TimelineSentence[];
@@ -145,6 +155,7 @@ export type Timeline = {
   totalFrames: number;
   scenes: TimelineScene[];
   brand?: TimelineBrand;
+<<<<<<< HEAD
   /** Nhạc nền & hiệu ứng âm thanh (mục "audio" trong config.json); thiếu thì dùng mặc định trong src/fx.ts */
   audio?: TimelineAudio;
 };
@@ -158,4 +169,6 @@ export type TimelineAudio = {
   sfx: boolean;
   /** Hệ số nhân âm lượng hiệu ứng âm thanh */
   sfxVolume: number;
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 };

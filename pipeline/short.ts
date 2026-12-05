@@ -4,6 +4,7 @@
 //
 // Khác bản ngang: bỏ intro logo 3 giây (Shorts cần vào nội dung ngay; logo kênh hiện nhỏ ở đầu khung),
 // phụ đề chia đoạn ngắn hơn cho chữ to, bố cục các cảnh/outro tự chuyển sang dạng dọc (useLayout()).
+<<<<<<< HEAD
 // Kèm out/short.srt khớp đúng bản Shorts (không có intro, đoạn phụ đề ngắn như trong video) để tải lên YouTube.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -11,6 +12,14 @@ import { join } from 'node:path';
 import type { SubChunk, Timeline, TimelineSentence } from '../src/types';
 import { resolveProject } from './lib/project';
 import { chunkSubtitle, toSrt } from './lib/text';
+=======
+
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { SubChunk, Timeline, TimelineSentence } from '../src/types';
+import { resolveProject } from './lib/project';
+import { chunkSubtitle } from './lib/text';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import { runRemotion } from './remotion';
 
 export const SHORT = { width: 1080, height: 1920, maxSeconds: 180, subtitleChars: 44 };
@@ -44,11 +53,15 @@ export function buildShortTimeline(dir: string): string {
     brand: t.brand && {
       ...t.brand,
       intro: undefined,
+<<<<<<< HEAD
       outro: t.brand.outro && {
         ...t.brand.outro,
         from: t.brand.outro.from - shift,
         sentences: t.brand.outro.sentences.map((s) => ({ ...s, subs: rechunk(s) })),
       },
+=======
+      outro: t.brand.outro && { ...t.brand.outro, from: t.brand.outro.from - shift },
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     },
   };
   const seconds = short.totalFrames / short.fps;
@@ -58,6 +71,7 @@ export function buildShortTimeline(dir: string): string {
   const out = join(dir, 'timeline.short.json');
   writeFileSync(out, JSON.stringify(short, null, 2));
   console.log(`Đã ghi timeline.short.json: ${SHORT.width}×${SHORT.height}, ${seconds.toFixed(1)} giây.`);
+<<<<<<< HEAD
   // Phụ đề SRT (gồm cả lời outro, giống out/video.srt của bản dài)
   const sections = [...short.scenes, ...(short.brand?.outro ? [short.brand.outro] : [])];
   const cues = sections.flatMap((sec) => sec.sentences.flatMap((s) => s.subs.map((c) => ({ text: c.text, from: sec.from + c.from, to: sec.from + c.to }))));
@@ -66,6 +80,8 @@ export function buildShortTimeline(dir: string): string {
     writeFileSync(join(dir, 'out', 'short.srt'), toSrt(cues, short.fps));
     console.log(`Đã ghi out/short.srt: ${cues.length} đoạn phụ đề.`);
   }
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   return out;
 }
 

@@ -11,8 +11,11 @@
     "render": "tsx pipeline/remotion.ts render",
     "make": "tsx pipeline/make.ts",
     "icons": "tsx pipeline/icons.ts",
+<<<<<<< HEAD
     "brands": "tsx pipeline/brands.ts",
     "sfx": "tsx pipeline/audio-assets.ts",
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     "logo": "tsx pipeline/logo.ts",
     "logo:png": "tsx pipeline/logo-png.ts",
     "thumb": "tsx pipeline/thumbnail.ts",
@@ -30,12 +33,18 @@
     "remotion": "4.0.548"
   },
   "devDependencies": {
+<<<<<<< HEAD
     "@lobehub/icons-static-svg": "^1.107.0",
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     "@types/node": "^26.6.11",
     "@types/opentype.js": "^1.3.10",
     "@types/react": "^19.3.3",
     "opentype.js": "^1.3.4",
+<<<<<<< HEAD
     "simple-icons": "^16.39.0",
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }

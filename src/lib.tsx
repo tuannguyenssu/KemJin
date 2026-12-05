@@ -1,23 +1,33 @@
 // Tiện ích dùng chung cho các cảnh: theme, font, hiệu ứng, icon, chữ nhấn mạnh.
 import React, { createContext, useContext } from 'react';
+<<<<<<< HEAD
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { loadFont } from '@remotion/google-fonts/BeVietnamPro';
 import { loadFont as loadMono } from '@remotion/google-fonts/JetBrainsMono';
 import { icons } from 'lucide-react';
 import type { BrandIcon, Theme, TimelineScene } from './types';
 import brands from './brands.json';
+=======
+import { Easing, interpolate, spring, useVideoConfig } from 'remotion';
+import { loadFont } from '@remotion/google-fonts/BeVietnamPro';
+import { icons } from 'lucide-react';
+import type { Theme, TimelineScene } from './types';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 
 export const { fontFamily } = loadFont('normal', {
   weights: ['400', '600', '700', '800'],
   subsets: ['vietnamese', 'latin', 'latin-ext'],
 });
 
+<<<<<<< HEAD
 /** Font đơn cách cho cảnh terminal / code. */
 export const { fontFamily: monoFamily } = loadMono('normal', {
   weights: ['400', '700'],
   subsets: ['vietnamese', 'latin', 'latin-ext'],
 });
 
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 // Theme mặc định "kemjin-light": chỉ dùng màu của logo (cam đất, đen than, nền ngà).
 // Theme thật lấy từ config.json qua timeline.json.
 export const DEFAULT_THEME: Theme = {
@@ -101,6 +111,7 @@ export function revealFrames(count: number, scene: TimelineScene, revealAt?: num
   return Array.from({ length: count }, (_, i) => Math.round(count === 1 ? a : a + ((b - a) * i) / (count - 1)));
 }
 
+<<<<<<< HEAD
 /** Logo thương hiệu đã lưu trong src/brands.json (`npm run brands -- add <tên>`). */
 export function getBrand(name?: string): BrandIcon | undefined {
   if (!name?.startsWith('brand:')) return undefined;
@@ -111,12 +122,16 @@ export function getBrand(name?: string): BrandIcon | undefined {
  * Icon theo tên: Lucide (vd "moon", "bed-double") hoặc logo thương hiệu "brand:<tên>" (vd "brand:openai").
  * Logo là SVG một màu, tô bằng `color` (màu theme), thu nhỏ ~84% để cân với nét mảnh của Lucide.
  */
+=======
+/** Icon từ thư viện Lucide theo tên (vd: "moon", "bed-double", "Smartphone"). */
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 export const Icon: React.FC<{ name?: string; size: number; color: string; strokeWidth?: number }> = ({
   name,
   size,
   color,
   strokeWidth = 1.8,
 }) => {
+<<<<<<< HEAD
   const brand = getBrand(name);
   if (brand) {
     const s = Math.round(size * 0.84);
@@ -134,6 +149,8 @@ export const Icon: React.FC<{ name?: string; size: number; color: string; stroke
       </div>
     );
   }
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   const lib = icons as Record<string, React.ComponentType<{ size?: number; color?: string; strokeWidth?: number }>>;
   const pascal = (name ?? '')
     .split(/[-_\s]+/)
@@ -176,7 +193,10 @@ export const AnimatedText: React.FC<{
     <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'inherit', columnGap: '0.28em', ...style }}>
       {richWords(text).map((w, i) => {
         const p = enter(frame, fps, delay + i * stagger, 16);
+<<<<<<< HEAD
         const hp = w.em ? ramp(frame, delay + i * stagger + 12, 14) : 0;
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
         return (
           <span
             key={i}
@@ -185,6 +205,7 @@ export const AnimatedText: React.FC<{
               opacity: p,
               transform: `translateY(${(1 - p) * 30}px)`,
               color: w.em ? theme.accent : undefined,
+<<<<<<< HEAD
               ...(w.em
                 ? {
                     backgroundImage: `linear-gradient(${alpha(theme.accent, 0.2)}, ${alpha(theme.accent, 0.2)})`,
@@ -193,6 +214,8 @@ export const AnimatedText: React.FC<{
                     backgroundSize: `${hp * 100}% 0.3em`,
                   }
                 : {}),
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
             }}
           >
             {w.word}
@@ -203,6 +226,7 @@ export const AnimatedText: React.FC<{
   );
 };
 
+<<<<<<< HEAD
 /**
  * Nét bút dạ quang dưới từ nhấn mạnh: quét từ trái sang phải sau `delay` khung hình.
  * Thumbnail (ảnh tĩnh, khung 0) không có nét này.
@@ -225,11 +249,20 @@ export const RichText: React.FC<{ text: string; delay?: number }> = ({ text, del
   const theme = useTheme();
   const frame = useCurrentFrame();
   const hl = useHighlight(delay);
+=======
+/** Chữ tĩnh có hỗ trợ *nhấn mạnh*. */
+export const RichText: React.FC<{ text: string }> = ({ text }) => {
+  const theme = useTheme();
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   return (
     <>
       {text.split(/(\*[^*]+\*)/g).map((part, i) =>
         part.startsWith('*') && part.endsWith('*') && part.length > 2 ? (
+<<<<<<< HEAD
           <span key={i} style={{ color: theme.accent, ...hl(frame) }}>
+=======
+          <span key={i} style={{ color: theme.accent }}>
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
             {part.slice(1, -1)}
           </span>
         ) : (
@@ -240,6 +273,7 @@ export const RichText: React.FC<{ text: string; delay?: number }> = ({ text, del
   );
 };
 
+<<<<<<< HEAD
 /** Độ lệch trôi nhẹ lên xuống (px) để icon/logo không đứng yên. */
 export function float(frame: number, amp = 8, period = 90, phase = 0) {
   return Math.sin(((frame + phase) / period) * 2 * Math.PI) * amp;
@@ -250,6 +284,8 @@ export function breathe(frame: number, period = 50) {
   return 0.5 + 0.5 * Math.sin((frame / period) * 2 * Math.PI);
 }
 
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 /** Tiêu đề nhỏ phía trên của cảnh, có vạch màu nhấn bên trái. */
 export const Heading: React.FC<{ text?: string; frame: number; fps: number }> = ({ text, frame, fps }) => {
   const theme = useTheme();

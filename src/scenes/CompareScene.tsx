@@ -40,7 +40,11 @@ const Side: React.FC<{ side: CompareSide; start: number; fromLeft: boolean; defa
       <div style={{ background: alpha(color, 0.18), padding: vertical ? '24px 36px' : '34px 44px', display: 'flex', alignItems: 'center', gap: 26 }}>
         {side.icon && <Icon name={side.icon} size={vertical ? 60 : 70} color={color} />}
         <div style={{ fontSize: vertical ? 46 : 50, fontWeight: 800, color: theme.text }}>
+<<<<<<< HEAD
           <RichText text={side.title} delay={start} />
+=======
+          <RichText text={side.title} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
         </div>
       </div>
       <div style={{ padding: vertical ? '22px 36px 28px' : '30px 44px 40px', display: 'flex', flexDirection: 'column', gap: vertical ? 16 : 22 }}>
@@ -50,7 +54,11 @@ const Side: React.FC<{ side: CompareSide; start: number; fromLeft: boolean; defa
             <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 20, opacity: ip, transform: `translateY(${(1 - ip) * 16}px)` }}>
               <Icon name={itemIcon} size={40} color={color} strokeWidth={3} />
               <div style={{ fontSize: vertical ? 40 : 38, color: theme.text, lineHeight: 1.3 }}>
+<<<<<<< HEAD
                 <RichText text={it} delay={start + 12 + i * 8} />
+=======
+                <RichText text={it} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
               </div>
             </div>
           );

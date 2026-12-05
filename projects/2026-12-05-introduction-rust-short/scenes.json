@@ -1,6 +1,10 @@
 {
   "title": "Rust: Vì sao các ông lớn công nghệ chuyển sang?",
+<<<<<<< HEAD
   "thumbnail": { "title": "Vì sao Big Tech *chọn Rust*?", "icon": "cog", "tag": "Lập Trình" },
+=======
+  "thumbnail": { "title": "Vì sao Big Tech *chọn Rust*?", "icon": "cog", "tag": "LẬP TRÌNH" },
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   "scenes": [
     {
       "id": "s01",

@@ -1,7 +1,11 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneShell } from '../components/SceneShell';
+<<<<<<< HEAD
 import { alpha, breathe, enter, Heading, pop, revealFrames, RichText, useLayout, useTheme } from '../lib';
+=======
+import { alpha, enter, Heading, pop, revealFrames, RichText, useLayout, useTheme } from '../lib';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import type { SceneProps } from './types';
 
 /** Các bước theo thứ tự (tối đa 5): vòng tròn đánh số nối bằng đường tiến trình. */
@@ -53,7 +57,11 @@ export const StepsScene: React.FC<SceneProps<'steps'>> = ({ visual, scene }) => 
                     flexShrink: 0,
                     borderRadius: '50%',
                     background: on ? theme.accent : theme.track,
+<<<<<<< HEAD
                     boxShadow: on ? `0 0 ${32 + 20 * breathe(frame)}px ${alpha(theme.accent, 0.3 + 0.2 * breathe(frame))}` : 'none',
+=======
+                    boxShadow: on ? `0 0 40px ${alpha(theme.accent, 0.45)}` : 'none',
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                     color: on ? theme.onAccent : theme.muted,
                     fontSize: 50,
                     fontWeight: 800,
@@ -80,7 +88,11 @@ export const StepsScene: React.FC<SceneProps<'steps'>> = ({ visual, scene }) => 
                   }}
                 >
                   <div>
+<<<<<<< HEAD
                     <RichText text={s} delay={reveals[i]} />
+=======
+                    <RichText text={s} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                   </div>
                 </div>
               </div>
@@ -133,7 +145,11 @@ export const StepsScene: React.FC<SceneProps<'steps'>> = ({ visual, scene }) => 
                     height: circle,
                     borderRadius: '50%',
                     background: on ? theme.accent : theme.track,
+<<<<<<< HEAD
                     boxShadow: on ? `0 0 ${32 + 20 * breathe(frame)}px ${alpha(theme.accent, 0.3 + 0.2 * breathe(frame))}` : 'none',
+=======
+                    boxShadow: on ? `0 0 40px ${alpha(theme.accent, 0.45)}` : 'none',
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                     color: on ? theme.onAccent : theme.muted,
                     fontSize: 56,
                     fontWeight: 800,
@@ -158,7 +174,11 @@ export const StepsScene: React.FC<SceneProps<'steps'>> = ({ visual, scene }) => 
                     transform: `translateY(${(1 - tp) * 24}px)`,
                   }}
                 >
+<<<<<<< HEAD
                   <RichText text={s} delay={reveals[i]} />
+=======
+                  <RichText text={s} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                 </div>
               </div>
             );

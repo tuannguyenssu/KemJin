@@ -13,8 +13,12 @@ export const ChartScene: React.FC<SceneProps<'chart'>> = ({ visual, scene }) => 
   const bars = visual.bars.slice(0, 6);
   const max = Math.max(...bars.map((b) => b.value), 1);
   const reveals = revealFrames(bars.length, scene, visual.revealAt);
+<<<<<<< HEAD
   // Số chữ số thập phân = nhiều nhất trong các cột (tối đa 2), để 9,95 không bị làm tròn thành 10,0
   const decimals = Math.min(2, Math.max(0, ...bars.map((b) => (String(b.value).split('.')[1] ?? '').length)));
+=======
+  const decimals = bars.some((b) => !Number.isInteger(b.value)) ? 1 : 0;
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   const { vertical } = useLayout();
   const barH = vertical ? (bars.length > 4 ? 40 : 52) : bars.length > 4 ? 58 : 76;
 

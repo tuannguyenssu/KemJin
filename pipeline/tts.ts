@@ -8,7 +8,11 @@ import { join } from 'node:path';
 import type { ScenesFile, SubChunk, Timeline, TimelineBrand, TimelineScene, TimelineSentence } from '../src/types';
 import { foreignWords, normalizeForTTS } from './lib/normalize';
 import { activeTheme, loadConfig, resolveProject, type Config } from './lib/project';
+<<<<<<< HEAD
 import { chunkSubtitle, splitSentences, srtTime } from './lib/text';
+=======
+import { chunkSubtitle, splitSentences } from './lib/text';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import { validateScenes } from './lib/validate';
 import { wavDuration } from './lib/wav';
 
@@ -45,6 +49,18 @@ async function runPool<T>(items: T[], limit: number, fn: (item: T, i: number) =>
   await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
 }
 
+<<<<<<< HEAD
+=======
+function srtTime(sec: number) {
+  const ms = Math.round(sec * 1000);
+  const h = Math.floor(ms / 3600000);
+  const m = Math.floor((ms % 3600000) / 60000);
+  const s = Math.floor((ms % 60000) / 1000);
+  const pad = (n: number, w = 2) => String(n).padStart(w, '0');
+  return `${pad(h)}:${pad(m)}:${pad(s)},${pad(ms % 1000, 3)}`;
+}
+
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 async function main() {
   const dir = resolveProject(process.argv[2]);
   const cfg = loadConfig();
@@ -134,7 +150,11 @@ async function main() {
     // 0.3 giây lặng đầu cảnh cho hình kịp xuất hiện
     const { sentences, end } = layout(p.sentences, cursor, 0.3, `cảnh ${p.scene.id}`);
     const durationInFrames = Math.ceil((end + tail) * fps);
+<<<<<<< HEAD
     scenes.push({ id: p.scene.id, visual: p.scene.visual, ...(p.scene.transition ? { transition: p.scene.transition } : {}), from: cursor, durationInFrames, sentences });
+=======
+    scenes.push({ id: p.scene.id, visual: p.scene.visual, from: cursor, durationInFrames, sentences });
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     cursor += durationInFrames;
   }
 
@@ -162,7 +182,10 @@ async function main() {
       intro: introFrames ? { from: 0, durationInFrames: introFrames } : undefined,
       outro,
     },
+<<<<<<< HEAD
     audio: cfg.audio,
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   };
   writeFileSync(join(dir, 'timeline.json'), JSON.stringify(timeline, null, 2));
   writeFileSync(join(dir, 'out', 'video.srt'), srt.join('\n'));

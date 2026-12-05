@@ -1,7 +1,11 @@
 import React from 'react';
 import { useCurrentFrame, useVideoConfig } from 'remotion';
 import { SceneShell } from '../components/SceneShell';
+<<<<<<< HEAD
 import { alpha, breathe, enter, float, Heading, Icon, pop, revealFrames, RichText, useLayout, useTheme } from '../lib';
+=======
+import { alpha, enter, Heading, Icon, pop, revealFrames, RichText, useLayout, useTheme } from '../lib';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import type { SceneProps } from './types';
 
 /** Danh sách ý: ≤3 ý xếp thành thẻ ngang, ≥4 ý xếp lưới 2 cột (khung dọc: 1 cột). Ý đang được đọc sẽ sáng viền. */
@@ -39,7 +43,11 @@ export const BulletsScene: React.FC<SceneProps<'bullets'>> = ({ visual, scene })
                 transform: `translateY(${(1 - p) * 50}px) scale(${active ? 1.03 : 1})`,
                 background: theme.card,
                 border: `3px solid ${active ? theme.accent : theme.border}`,
+<<<<<<< HEAD
                 boxShadow: active ? `0 0 ${40 + 24 * breathe(frame)}px ${alpha(theme.accent, 0.16 + 0.14 * breathe(frame))}` : 'none',
+=======
+                boxShadow: active ? `0 0 50px ${alpha(theme.accent, 0.25)}` : 'none',
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                 borderRadius: 28,
                 padding: wide ? '54px 40px' : dense ? '18px 30px' : '28px 34px',
                 display: 'flex',
@@ -59,7 +67,11 @@ export const BulletsScene: React.FC<SceneProps<'bullets'>> = ({ visual, scene })
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
+<<<<<<< HEAD
                   transform: `translateY(${float(frame, 4, 80, i * 25)}px) scale(${ip})`,
+=======
+                  transform: `scale(${ip})`,
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
                 }}
               >
                 {it.icon ? (
@@ -69,7 +81,11 @@ export const BulletsScene: React.FC<SceneProps<'bullets'>> = ({ visual, scene })
                 )}
               </div>
               <div style={{ fontSize: wide ? 42 : vertical ? (dense ? 38 : 44) : 38, fontWeight: 600, color: theme.text, lineHeight: 1.35 }}>
+<<<<<<< HEAD
                 <RichText text={it.text} delay={reveals[i]} />
+=======
+                <RichText text={it.text} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
               </div>
             </div>
           );

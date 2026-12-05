@@ -22,7 +22,11 @@ export type ThumbnailProps = {
 export const THUMB_DEFAULT: ThumbnailProps = {
   title: 'Tiêu đề *thumbnail*',
   icon: 'sparkles',
+<<<<<<< HEAD
   tag: 'Tin AI',
+=======
+  tag: 'TIN AI',
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   brandName: 'KemJin News',
   theme: DEFAULT_THEME,
 };

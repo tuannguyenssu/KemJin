@@ -1,10 +1,15 @@
+<<<<<<< HEAD
 import React, { useMemo } from 'react';
+=======
+import React from 'react';
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 import { AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import { Background } from './components/Background';
 import { Mark, Wordmark } from './components/Brand';
 import { Intro } from './components/Intro';
 import { Outro } from './components/Outro';
 import { Subtitles } from './components/Subtitles';
+<<<<<<< HEAD
 import { Wipe } from './components/Wipe';
 import { DEFAULT_AUDIO, MotionContext, musicVolumes, planMotion, planSfx, WIPE_FRAMES } from './fx';
 import type { SfxName } from './fx';
@@ -29,6 +34,19 @@ import type { Timeline, TimelineScene } from './types';
 
 const SFX_SRC: Record<SfxName, string> = { pop: popSrc, ting: tingSrc, impact: impactSrc };
 
+=======
+import { fontFamily, ThemeContext, useLayout } from './lib';
+import { BulletsScene } from './scenes/BulletsScene';
+import { ChartScene } from './scenes/ChartScene';
+import { CompareScene } from './scenes/CompareScene';
+import { IconScene } from './scenes/IconScene';
+import { QuoteScene } from './scenes/QuoteScene';
+import { StatScene } from './scenes/StatScene';
+import { StepsScene } from './scenes/StepsScene';
+import { TitleScene } from './scenes/TitleScene';
+import type { Timeline, TimelineScene } from './types';
+
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
 const SceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
   const v = scene.visual;
   switch (v.type) {
@@ -48,6 +66,7 @@ const SceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       return <QuoteScene visual={v} scene={scene} />;
     case 'chart':
       return <ChartScene visual={v} scene={scene} />;
+<<<<<<< HEAD
     case 'logos':
       return <LogosScene visual={v} scene={scene} />;
     case 'terminal':
@@ -56,6 +75,8 @@ const SceneView: React.FC<{ scene: TimelineScene }> = ({ scene }) => {
       return <CodeScene visual={v} scene={scene} />;
     case 'timeline':
       return <TimelineView visual={v} scene={scene} />;
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
     default:
       return null;
   }
@@ -78,10 +99,13 @@ export const Main: React.FC<Timeline> = (props) => {
   const { vertical } = useLayout();
   const first = props.scenes[0];
   const last = props.scenes[props.scenes.length - 1];
+<<<<<<< HEAD
   const audio = { ...DEFAULT_AUDIO, ...props.audio };
   const motion = useMemo(() => planMotion(props.scenes), [props.scenes]);
   const sfx = useMemo(() => planSfx(props, motion), [props, motion]);
   const music = useMemo(() => (audio.music ? musicVolumes(props) : []), [props, audio.music]);
+=======
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
   return (
     <ThemeContext.Provider value={props.theme}>
       <AbsoluteFill style={{ fontFamily, color: props.theme.text }}>
@@ -91,11 +115,17 @@ export const Main: React.FC<Timeline> = (props) => {
             <Intro name={props.brand.name} tagline={props.brand.tagline} duration={intro.durationInFrames} />
           </Sequence>
         )}
+<<<<<<< HEAD
         {props.scenes.map((scene, i) => (
           <Sequence key={scene.id} from={scene.from} durationInFrames={scene.durationInFrames} name={`${scene.id} · ${scene.visual.type} · ${motion[i].enter}`}>
             <MotionContext.Provider value={motion[i]}>
               <SceneView scene={scene} />
             </MotionContext.Provider>
+=======
+        {props.scenes.map((scene) => (
+          <Sequence key={scene.id} from={scene.from} durationInFrames={scene.durationInFrames} name={`${scene.id} · ${scene.visual.type}`}>
+            <SceneView scene={scene} />
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
             {scene.sentences.map((s, i) => (
               <Sequence key={i} from={s.from} durationInFrames={s.durationInFrames + 6} layout="none" name={`câu ${i + 1}`}>
                 <Audio src={staticFile(s.audio)} />
@@ -118,6 +148,7 @@ export const Main: React.FC<Timeline> = (props) => {
             <ShortHeader name={props.brand.name} duration={last.from + last.durationInFrames - first.from} />
           </Sequence>
         )}
+<<<<<<< HEAD
         {props.scenes.map((scene, i) =>
           motion[i].enter === 'wipe' ? (
             <Sequence key={`wipe-${scene.id}`} from={scene.from - WIPE_FRAMES / 2} durationInFrames={WIPE_FRAMES + 3} name="chuyển phần · wipe">
@@ -132,6 +163,9 @@ export const Main: React.FC<Timeline> = (props) => {
           </Sequence>
         ))}
         {audio.music && music.length > 0 && <Audio src={musicSrc} loop volume={(f) => music[Math.min(f, music.length - 1)] ?? 0} name="nhạc nền" />}
+=======
+        {props.subtitles && <Subtitles scenes={props.scenes} />}
+>>>>>>> 040b55232b642acae0bd0362341fc55bda7766d0
       </AbsoluteFill>
     </ThemeContext.Provider>
   );
